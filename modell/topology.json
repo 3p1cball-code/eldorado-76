@@ -1,0 +1,1436 @@
+{
+  "columns": [
+    "triangles",
+    "boundary_edges",
+    "multi_face_edges",
+    "loose_vertices",
+    "non_manifold_vertices"
+  ],
+  "objects": {
+    "eld76_hood": [
+      22040,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_trunklid": [
+      29080,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_body": [
+      53728,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_windscreen_frame": [
+      14344,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_rear_panel": [
+      9950,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_fender_FR": [
+      19040,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_quarter_RR": [
+      10664,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_wheelhouse_FR": [
+      8640,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_wheelhouse_RR": [
+      2200,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_door_R": [
+      100156,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_fender_FL": [
+      19040,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_quarter_RL": [
+      10664,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_wheelhouse_FL": [
+      8640,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_wheelhouse_RL": [
+      2200,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_door_L": [
+      97056,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_door_reveal_L": [
+      1140,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_door_reveal_R": [
+      1140,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_hood_spear": [
+      1410,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_windshield": [
+      2464,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_bumper_F": [
+      11306,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_grille": [
+      340056,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_bumper_R": [
+      1622,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_plate_F": [
+      670,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_fuel_door": [
+      670,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_trunk_crest": [
+      7460,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_emblem_hood": [
+      24262,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_headlight_R": [
+      20608,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_headlight_glass_R": [
+      93056,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_turnsignal_R": [
+      10462,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_corner_R": [
+      6512,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_taillight_R": [
+      10752,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_sidemarker_R": [
+      1226,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_script_R": [
+      9048,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_mirror_R": [
+      14788,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_headlight_L": [
+      20608,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_headlight_glass_L": [
+      93056,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_turnsignal_L": [
+      10462,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_corner_L": [
+      6512,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_taillight_L": [
+      10752,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_sidemarker_L": [
+      1226,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_script_L": [
+      5528,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_mirror_L": [
+      11268,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_scuttle_wipers": [
+      2608,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_lamp_seals_L": [
+      192,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_parking_optics_L": [
+      864,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_lamp_seals_R": [
+      192,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_parking_optics_R": [
+      864,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_plate_surround": [
+      368,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_rocker_bead_L": [
+      4112,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_rocker_bead_R": [
+      4112,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_interior": [
+      82192,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_seat_F": [
+      46328,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_seat_R": [
+      83392,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_trunk_trim": [
+      8512,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_spare": [
+      102222,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_dashboard": [
+      57148,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_mirror_center": [
+      878,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_column": [
+      1344,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_vents": [
+      54970,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_radio": [
+      9842,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_gauges": [
+      24,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_seat_FR": [
+      57296,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_seat_FL": [
+      57296,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_steeringwheel": [
+      322384,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_pedal_gas": [
+      494,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_pedal_brake": [
+      462,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_pedal_parking": [
+      240,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_steering_trim": [
+      1320,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_shift_lever": [
+      736,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_carpet_mat_L": [
+      782,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_carpet_mat_R": [
+      782,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_instrument_bezel": [
+      224,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_engine_500": [
+      2536,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_aircleaner": [
+      2432,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_radiator": [
+      716,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_fan": [
+      800,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_enginebay": [
+      2998,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_bay_liners": [
+      4588,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_core_support": [
+      4892,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_accessories": [
+      9064,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_sump_500": [
+      1620,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_starter_500": [
+      868,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_bellhousing": [
+      2752,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_torque_converter": [
+      2420,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_transaxle": [
+      4344,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_thm425_pan": [
+      1596,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_chain_cover": [
+      3272,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_sprocket_drive": [
+      1708,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_sprocket_driven": [
+      1708,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_morse_chain": [
+      9400,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_final_drive": [
+      3156,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_extension_R": [
+      380,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_carrier_R": [
+      560,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_column_seal": [
+      956,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_ps_reservoir": [
+      516,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_ps_plumbing": [
+      2324,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_frame": [
+      2684,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_exhaust": [
+      1008,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_fueltank": [
+      1216,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_underpan": [
+      16528,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_tailpipe_lip": [
+      432,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_downpipe_L": [
+      2300,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_rearaxle": [
+      68,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_swaybar_F": [
+      116,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_endlink_FL": [
+      44,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_controlarm_F_upper_L": [
+      436,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_controlarm_F_lower_L": [
+      436,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_torsionbar_L": [
+      44,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_damper_FL": [
+      88,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_damper_rod_FL": [
+      88,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_endlink_FR": [
+      44,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_controlarm_F_upper_R": [
+      436,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_controlarm_F_lower_R": [
+      436,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_torsionbar_R": [
+      44,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_damper_FR": [
+      88,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_damper_rod_FR": [
+      88,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_swaybar_R": [
+      116,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_rotor_RL": [
+      184,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_caliper_RL": [
+      152,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_knuckle_RL": [
+      152,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_endlink_RL": [
+      44,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_link_R_upper_L": [
+      284,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_link_R_lower_L": [
+      284,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_spring_R_L": [
+      1502,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_damper_RL": [
+      88,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_damper_rod_RL": [
+      132,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_rotor_RR": [
+      184,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_caliper_RR": [
+      152,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_knuckle_RR": [
+      152,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_endlink_RR": [
+      44,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_link_R_upper_R": [
+      284,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_link_R_lower_R": [
+      284,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_spring_R_R": [
+      1502,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_damper_RR": [
+      88,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_damper_rod_RR": [
+      132,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_knuckle_FL": [
+      1656,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_rotor_FL": [
+      3164,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_caliper_FL": [
+      1676,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_tripod_L": [
+      1016,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_halfshaft_L": [
+      284,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_cv_outer_L": [
+      764,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_boot_inner_L": [
+      1772,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_boot_outer_L": [
+      1772,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_knuckle_FR": [
+      1656,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_rotor_FR": [
+      3164,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_caliper_FR": [
+      1676,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_tripod_R": [
+      1016,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_halfshaft_R": [
+      752,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_cv_outer_R": [
+      764,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_boot_inner_R": [
+      1772,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_boot_outer_R": [
+      1772,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_saginaw_gear": [
+      1960,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_steering_shaft": [
+      840,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_steering_segment_0": [
+      552,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_steering_segment_1": [
+      552,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_steering_segment_2": [
+      184,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_pitman_arm": [
+      520,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_tierod_L": [
+      1608,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_steering_arm_L": [
+      264,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_idler_bracket": [
+      412,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_idler_arm": [
+      520,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_tierod_R": [
+      1608,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_steering_arm_R": [
+      264,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_drag_link": [
+      2224,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_stabilizer_bracket": [
+      44,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_steering_damper": [
+      524,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_steering_damper_rod": [
+      292,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_tire_lr78_15_RL": [
+      193952,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_wheel_15x6jk_RL": [
+      37920,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_hubcap_RL": [
+      15734,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_tire_lr78_15_FL": [
+      193952,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_wheel_15x6jk_FL": [
+      37920,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_hubcap_FL": [
+      15734,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_tire_lr78_15_RR": [
+      193952,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_wheel_15x6jk_RR": [
+      37920,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_hubcap_RR": [
+      15734,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_tire_lr78_15_FR": [
+      193952,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_wheel_15x6jk_FR": [
+      37920,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_hubcap_FR": [
+      15734,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_rim_barrel_FL": [
+      3744,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_wheel_reveal_FL": [
+      7680,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_rim_barrel_RL": [
+      3744,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_wheel_reveal_RL": [
+      7680,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_rim_barrel_FR": [
+      3744,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_wheel_reveal_FR": [
+      7680,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_rim_barrel_RR": [
+      3744,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_wheel_reveal_RR": [
+      7680,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_top_well_cover": [
+      12288,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_top_well_piping": [
+      4124,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_convertible_top": [
+      5676,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_backlight": [
+      924,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_roof_binding": [
+      4940,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_roof_well_seal": [
+      1608,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_door_glass_L": [
+      832,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_quarter_glass_L": [
+      392,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_window_binding_L": [
+      756,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_door_glass_R": [
+      832,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_quarter_glass_R": [
+      392,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_window_binding_R": [
+      756,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_skirt_RL": [
+      1308,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_skirt_moulding_RL": [
+      652,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_skirt_RR": [
+      1308,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eld76_skirt_moulding_RR": [
+      652,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "intersections": {
+    "wheelhouse_FL:core_support": 224,
+    "wheelhouse_FR:core_support": 224
+  }
+}

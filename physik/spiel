@@ -1,0 +1,51 @@
+#!/bin/bash
+# Install the test build as an unpacked mod in a separate BeamNG profile on the
+# workstation and start the game there. The standard installation is opt-in.
+#   bash spiel           copy mod, start game
+#   bash spiel --copy    copy mod only (game already running: Ctrl+R reloads the car)
+#   bash spiel --both    copy to the separate and the standard profile, no launch
+set -eu
+cd "$(dirname "$0")"
+P=/home/alex/eld76_build_upBEuy/spielprofil
+MOD=$P/current/mods/unpacked/eld76_cadillac/vehicles/eld76_cadillac
+vehicle=testprofil/vehicles/eld76_cadillac
+# The selector indexes every .pc. Avoid re-registering an unchanged config
+# and its previews on a running client just because build.py rewrote them.
+test "$(find "$vehicle" -name '*.pc' -printf '%f\n')" = L67.pc
+test "$(find "$vehicle" -name 'info_*.json' -printf '%f\n')" = info_L67.json
+ssh nobara "mkdir -p $MOD && if [ ! -d $P/current/settings ]; then cp -a ~/.local/share/BeamNG/BeamNG.drive/current/settings $P/current/; fi"
+rsync -ac --no-times --delete "$vehicle/" nobara:$MOD/
+if [ "${1:-}" = "--both" ]; then
+    NORMAL=/home/alex/.local/share/BeamNG/BeamNG.drive/current/mods/unpacked/eld76_cadillac/vehicles/eld76_cadillac
+    ssh nobara "mkdir -p $NORMAL"
+    rsync -ac --no-times --delay-updates "$vehicle/" nobara:$NORMAL/
+    for folder in "$MOD" "$NORMAL"; do
+        diff=$(rsync -anic --no-times "$vehicle/" nobara:"$folder/")
+        if [ -n "$diff" ]; then echo "$diff"; exit 1; fi
+        configs=$(ssh nobara "find '$folder' -name '*.pc' -printf '%f\n'")
+        if [ "$configs" != L67.pc ]; then echo "Konfigurationen in $folder: $configs"; exit 1; fi
+        echo "Geprüft: $folder"
+    done
+fi
+# Keep the local application entry in sync with this build's userpath.
+ssh nobara "mkdir -p ~/.local/share/applications && cat > ~/.local/share/applications/eld76-cadillac.desktop && desktop-file-validate ~/.local/share/applications/eld76-cadillac.desktop" <<EOF
+[Desktop Entry]
+Type=Application
+Name=BeamNG – Cadillac
+Comment=Eldorado 1976 im separaten Spielprofil
+Exec=steam -applaunch 284160 -userpath $P
+Icon=steam_icon_284160
+Categories=Game;Simulation;
+Terminal=false
+EOF
+case "${1:-}" in --copy|--both) exit 0;; esac
+ssh nobara 'bash -s' <<EOF
+set -eu
+if pgrep -f "BeamNG.drive.x64" >/dev/null; then echo "BeamNG läuft bereits"; exit 0; fi
+pid=\$(pgrep -u alex -x plasmashell | head -1)
+while IFS= read -r -d '' kv; do
+  case "\$kv" in DISPLAY=*|WAYLAND_DISPLAY=*|XDG_RUNTIME_DIR=*|DBUS_SESSION_BUS_ADDRESS=*|XAUTHORITY=*|XDG_CURRENT_DESKTOP=*|XDG_SESSION_TYPE=*) export "\$kv";; esac
+done < /proc/\$pid/environ
+setsid -f steam -applaunch 284160 -userpath $P >/dev/null 2>&1 < /dev/null
+echo gestartet
+EOF

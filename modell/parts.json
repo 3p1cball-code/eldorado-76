@@ -1,0 +1,6165 @@
+{
+  "eld76_accessories": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 4894,
+    "source": "L67 | fitted detail",
+    "vertices": 2575,
+    "materials": [
+      "eld76_enamel",
+      "eld76_satin",
+      "eld76_vinyl",
+      "eld76_grille",
+      "eld76_mechanical"
+    ],
+    "collection": "04 Powertrain",
+    "bounds": [
+      [
+        -0.81084,
+        -2.4228399,
+        0.409
+      ],
+      [
+        0.5254164,
+        -1.0638573,
+        0.9080092
+      ]
+    ]
+  },
+  "eld76_aircleaner": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 2432,
+    "source": "L67 mechanical study",
+    "vertices": 1228,
+    "materials": [
+      "eld76_black",
+      "eld76_grille",
+      "eld76_satin",
+      "eld76_tire"
+    ],
+    "collection": "04 Powertrain",
+    "bounds": [
+      [
+        -0.245,
+        -2.2848101,
+        0.5948957
+      ],
+      [
+        0.5009502,
+        -1.4660003,
+        0.929
+      ]
+    ]
+  },
+  "eld76_backlight": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 924,
+    "source": "L67 | fitted detail",
+    "vertices": 464,
+    "materials": [
+      "eld76_glass"
+    ],
+    "collection": "09 Closed",
+    "bounds": [
+      [
+        -0.5659541,
+        1.037681,
+        1.0473589
+      ],
+      [
+        0.5659541,
+        1.5662564,
+        1.3013917
+      ]
+    ]
+  },
+  "eld76_bay_liners": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 4588,
+    "source": "L67 | fitted detail",
+    "vertices": 2312,
+    "materials": [
+      "eld76_vinyl",
+      "eld76_mechanical"
+    ],
+    "collection": "04 Powertrain",
+    "bounds": [
+      [
+        -0.8930001,
+        -2.4670269,
+        0.2806386
+      ],
+      [
+        0.8930001,
+        -0.9341511,
+        0.9973171
+      ]
+    ]
+  },
+  "eld76_bellhousing": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 2752,
+    "source": "L67 | UPP study",
+    "vertices": 1448,
+    "materials": [
+      "eld76_cast_alloy",
+      "eld76_satin",
+      "eld76_grille"
+    ],
+    "collection": "04 Powertrain",
+    "bounds": [
+      [
+        -0.2034802,
+        -1.376,
+        0.3015198
+      ],
+      [
+        0.2034802,
+        -1.194,
+        0.7084802
+      ]
+    ]
+  },
+  "eld76_body": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 23640,
+    "source": "47:Heck [8]; 47:Heck [35, 36]; 47:Heck [168, 171]",
+    "vertices": 11830,
+    "materials": [
+      "eld76_main",
+      "eld76_chrome"
+    ],
+    "collection": "01 Body",
+    "bounds": [
+      [
+        -1.0095038,
+        -1.2763158,
+        0.2546431
+      ],
+      [
+        1.0095191,
+        2.6681423,
+        1.0423592
+      ]
+    ]
+  },
+  "eld76_boot_inner_L": {
+    "role": "prop",
+    "pivot": [
+      0.40300002694129944,
+      -1.7110000848770142,
+      0.36500000953674316
+    ],
+    "axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "triangles": 1772,
+    "source": "L67 | UPP study",
+    "vertices": 892,
+    "materials": [
+      "eld76_tire",
+      "eld76_satin",
+      "eld76_grille"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        0.417,
+        -1.7680001,
+        0.308
+      ],
+      [
+        0.5190001,
+        -1.654,
+        0.4259749
+      ]
+    ]
+  },
+  "eld76_boot_inner_R": {
+    "role": "prop",
+    "pivot": [
+      -0.34800001978874207,
+      -1.7110000848770142,
+      0.36500000953674316
+    ],
+    "axis": [
+      -1.0,
+      -0.0,
+      -0.0
+    ],
+    "triangles": 1772,
+    "source": "L67 | UPP study",
+    "vertices": 892,
+    "materials": [
+      "eld76_tire",
+      "eld76_satin",
+      "eld76_grille"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        -0.464,
+        -1.7680001,
+        0.308
+      ],
+      [
+        -0.362,
+        -1.654,
+        0.4259749
+      ]
+    ]
+  },
+  "eld76_boot_outer_L": {
+    "role": "prop",
+    "pivot": [
+      0.6680000424385071,
+      -1.7110000848770142,
+      0.36500000953674316
+    ],
+    "axis": [
+      -1.0,
+      -0.0,
+      -0.0
+    ],
+    "triangles": 1772,
+    "source": "L67 | UPP study",
+    "vertices": 892,
+    "materials": [
+      "eld76_tire",
+      "eld76_satin",
+      "eld76_grille"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        0.552,
+        -1.7680001,
+        0.308
+      ],
+      [
+        0.654,
+        -1.654,
+        0.4259749
+      ]
+    ]
+  },
+  "eld76_boot_outer_R": {
+    "role": "prop",
+    "pivot": [
+      -0.6680000424385071,
+      -1.7110000848770142,
+      0.36500000953674316
+    ],
+    "axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "triangles": 1772,
+    "source": "L67 | UPP study",
+    "vertices": 892,
+    "materials": [
+      "eld76_tire",
+      "eld76_satin",
+      "eld76_grille"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        -0.654,
+        -1.7680001,
+        0.308
+      ],
+      [
+        -0.552,
+        -1.654,
+        0.4259749
+      ]
+    ]
+  },
+  "eld76_bumper_F": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 11306,
+    "source": "47:Heck [30]",
+    "vertices": 5655,
+    "materials": [
+      "eld76_chrome"
+    ],
+    "collection": "02 Brightwork",
+    "bounds": [
+      [
+        -0.8646289,
+        -2.8460004,
+        0.2285283
+      ],
+      [
+        0.8646278,
+        -2.4670877,
+        0.599368
+      ]
+    ]
+  },
+  "eld76_bumper_R": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 1622,
+    "source": "47:Heck [102]",
+    "vertices": 813,
+    "materials": [
+      "eld76_chrome"
+    ],
+    "collection": "02 Brightwork",
+    "bounds": [
+      [
+        -0.8033857,
+        2.64836,
+        0.3421799
+      ],
+      [
+        0.8033877,
+        2.8460002,
+        0.4519638
+      ]
+    ]
+  },
+  "eld76_caliper_FL": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 1676,
+    "source": "L67 | UPP study",
+    "vertices": 878,
+    "materials": [
+      "eld76_cast_iron",
+      "eld76_satin",
+      "eld76_grille",
+      "eld76_tire",
+      "eld76_black",
+      "eld76_brass"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        0.6330873,
+        -1.6557065,
+        0.3236579
+      ],
+      [
+        0.785,
+        -1.516413,
+        0.4765822
+      ]
+    ]
+  },
+  "eld76_caliper_FR": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 1676,
+    "source": "L67 | UPP study",
+    "vertices": 878,
+    "materials": [
+      "eld76_cast_iron",
+      "eld76_satin",
+      "eld76_grille",
+      "eld76_tire",
+      "eld76_black",
+      "eld76_brass"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        -0.785,
+        -1.6557065,
+        0.3236579
+      ],
+      [
+        -0.6330873,
+        -1.5035115,
+        0.4765822
+      ]
+    ]
+  },
+  "eld76_caliper_RL": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 152,
+    "source": "L67 mechanical study",
+    "vertices": 80,
+    "materials": [
+      "eld76_mechanical",
+      "eld76_satin"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        0.6815,
+        1.554484,
+        0.3384179
+      ],
+      [
+        0.779,
+        1.6660032,
+        0.4768325
+      ]
+    ]
+  },
+  "eld76_caliper_RR": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 152,
+    "source": "L67 mechanical study",
+    "vertices": 80,
+    "materials": [
+      "eld76_mechanical",
+      "eld76_satin"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        -0.779,
+        1.554484,
+        0.3384179
+      ],
+      [
+        -0.6815,
+        1.6660032,
+        0.4768325
+      ]
+    ]
+  },
+  "eld76_carpet_mat_L": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 782,
+    "source": "L67 | fitted detail",
+    "vertices": 419,
+    "materials": [
+      "eld76_carpet",
+      "eld76_dashboard"
+    ],
+    "collection": "03 Interior",
+    "bounds": [
+      [
+        0.1366012,
+        -0.7413856,
+        0.3448694
+      ],
+      [
+        0.6593701,
+        -0.332604,
+        0.3610125
+      ]
+    ]
+  },
+  "eld76_carpet_mat_R": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 782,
+    "source": "L67 | fitted detail",
+    "vertices": 419,
+    "materials": [
+      "eld76_carpet",
+      "eld76_dashboard"
+    ],
+    "collection": "03 Interior",
+    "bounds": [
+      [
+        -0.6593701,
+        -0.7413856,
+        0.3448694
+      ],
+      [
+        -0.1366012,
+        -0.332604,
+        0.3610125
+      ]
+    ]
+  },
+  "eld76_carrier_R": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 560,
+    "source": "L67 | UPP study",
+    "vertices": 292,
+    "materials": [
+      "eld76_cadillac_blue",
+      "eld76_satin",
+      "eld76_grille"
+    ],
+    "collection": "04 Powertrain",
+    "bounds": [
+      [
+        -0.283,
+        -1.806564,
+        0.3073647
+      ],
+      [
+        -0.1610096,
+        -1.6158459,
+        0.474768
+      ]
+    ]
+  },
+  "eld76_chain_cover": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 3272,
+    "source": "L67 | UPP study",
+    "vertices": 1742,
+    "materials": [
+      "eld76_cast_alloy",
+      "eld76_cadillac_blue",
+      "eld76_satin",
+      "eld76_grille"
+    ],
+    "collection": "04 Powertrain",
+    "bounds": [
+      [
+        -0.1193122,
+        -1.1980001,
+        0.2285964
+      ],
+      [
+        0.3854036,
+        -1.0960001,
+        0.6243122
+      ]
+    ]
+  },
+  "eld76_column": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 1344,
+    "source": "47:Heck [106]",
+    "vertices": 672,
+    "materials": [
+      "eld76_dashboard"
+    ],
+    "collection": "03 Interior",
+    "bounds": [
+      [
+        0.3633138,
+        -0.6935628,
+        0.8701001
+      ],
+      [
+        0.4532382,
+        -0.6071586,
+        0.9624169
+      ]
+    ]
+  },
+  "eld76_column_seal": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 956,
+    "source": "L67 | UPP study",
+    "vertices": 496,
+    "materials": [
+      "eld76_tire",
+      "eld76_grille",
+      "eld76_satin"
+    ],
+    "collection": "04 Powertrain",
+    "bounds": [
+      [
+        0.3525943,
+        -1.1055105,
+        0.7311907
+      ],
+      [
+        0.4685599,
+        -1.0441393,
+        0.8395929
+      ]
+    ]
+  },
+  "eld76_controlarm_F_lower_L": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 436,
+    "source": "L67 mechanical study",
+    "vertices": 232,
+    "materials": [
+      "eld76_mechanical",
+      "eld76_satin"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        0.3244312,
+        -1.9390002,
+        0.214
+      ],
+      [
+        0.696012,
+        -1.483,
+        0.2965689
+      ]
+    ]
+  },
+  "eld76_controlarm_F_lower_R": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 436,
+    "source": "L67 mechanical study",
+    "vertices": 232,
+    "materials": [
+      "eld76_mechanical",
+      "eld76_satin"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        -0.696012,
+        -1.9390002,
+        0.214
+      ],
+      [
+        -0.3244312,
+        -1.483,
+        0.2965689
+      ]
+    ]
+  },
+  "eld76_controlarm_F_upper_L": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 436,
+    "source": "L67 mechanical study",
+    "vertices": 232,
+    "materials": [
+      "eld76_mechanical",
+      "eld76_satin"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        0.4244311,
+        -1.9390001,
+        0.462
+      ],
+      [
+        0.6960119,
+        -1.483,
+        0.544569
+      ]
+    ]
+  },
+  "eld76_controlarm_F_upper_R": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 436,
+    "source": "L67 mechanical study",
+    "vertices": 232,
+    "materials": [
+      "eld76_mechanical",
+      "eld76_satin"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        -0.6960119,
+        -1.9390001,
+        0.462
+      ],
+      [
+        -0.4244311,
+        -1.483,
+        0.544569
+      ]
+    ]
+  },
+  "eld76_convertible_top": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 5676,
+    "source": "L67 | fitted detail",
+    "vertices": 2838,
+    "materials": [
+      "eld76_canvas"
+    ],
+    "collection": "09 Closed",
+    "bounds": [
+      [
+        -0.862,
+        -0.397,
+        0.9494129
+      ],
+      [
+        0.862,
+        1.7800001,
+        1.416
+      ]
+    ]
+  },
+  "eld76_core_support": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 2348,
+    "source": "L67 | fitted detail",
+    "vertices": 1224,
+    "materials": [
+      "eld76_enamel",
+      "eld76_satin",
+      "eld76_mechanical"
+    ],
+    "collection": "04 Powertrain",
+    "bounds": [
+      [
+        -0.7850302,
+        -2.4490001,
+        0.698042
+      ],
+      [
+        0.7850321,
+        -1.0575179,
+        0.9637611
+      ]
+    ]
+  },
+  "eld76_corner_L": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 3580,
+    "source": "47:Heck [80]; 47:Heck [163]",
+    "vertices": 1792,
+    "materials": [
+      "eld76_chrome",
+      "eld76_lights"
+    ],
+    "collection": "02 Brightwork",
+    "bounds": [
+      [
+        0.8735003,
+        -2.8088217,
+        0.3357183
+      ],
+      [
+        0.9921303,
+        -2.6599016,
+        0.8569957
+      ]
+    ]
+  },
+  "eld76_corner_R": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 3580,
+    "source": "47:Heck [79]; 47:Heck [162]",
+    "vertices": 1792,
+    "materials": [
+      "eld76_chrome",
+      "eld76_lights",
+      "eld76_main"
+    ],
+    "collection": "02 Brightwork",
+    "bounds": [
+      [
+        -0.9921318,
+        -2.808821,
+        0.3357154
+      ],
+      [
+        -0.8735018,
+        -2.6599004,
+        0.8569958
+      ]
+    ]
+  },
+  "eld76_cv_outer_L": {
+    "role": "prop",
+    "pivot": [
+      0.6680000424385071,
+      -1.7110000848770142,
+      0.36500000953674316
+    ],
+    "axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "triangles": 764,
+    "source": "L67 | UPP study",
+    "vertices": 420,
+    "materials": [
+      "eld76_cast_alloy",
+      "eld76_cast_iron"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        0.642,
+        -1.7720001,
+        0.304
+      ],
+      [
+        0.813,
+        -1.6500001,
+        0.426
+      ]
+    ]
+  },
+  "eld76_cv_outer_R": {
+    "role": "prop",
+    "pivot": [
+      -0.6680000424385071,
+      -1.7110000848770142,
+      0.36500000953674316
+    ],
+    "axis": [
+      -1.0,
+      -0.0,
+      -0.0
+    ],
+    "triangles": 764,
+    "source": "L67 | UPP study",
+    "vertices": 420,
+    "materials": [
+      "eld76_cast_alloy",
+      "eld76_cast_iron"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        -0.813,
+        -1.7720001,
+        0.304
+      ],
+      [
+        -0.642,
+        -1.6500001,
+        0.426
+      ]
+    ]
+  },
+  "eld76_damper_FL": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 88,
+    "source": "L67 mechanical study",
+    "vertices": 48,
+    "materials": [
+      "eld76_mechanical"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        0.4990157,
+        -1.6347829,
+        0.2308178
+      ],
+      [
+        0.618,
+        -1.5523372,
+        0.5375669
+      ]
+    ]
+  },
+  "eld76_damper_FR": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 88,
+    "source": "L67 mechanical study",
+    "vertices": 48,
+    "materials": [
+      "eld76_mechanical"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        -0.618,
+        -1.6348649,
+        0.2308178
+      ],
+      [
+        -0.4990989,
+        -1.5522552,
+        0.5375642
+      ]
+    ]
+  },
+  "eld76_damper_RL": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 88,
+    "source": "L67 mechanical study",
+    "vertices": 48,
+    "materials": [
+      "eld76_mechanical"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        0.4457854,
+        1.5457875,
+        0.2800606
+      ],
+      [
+        0.6534513,
+        1.6714847,
+        0.576975
+      ]
+    ]
+  },
+  "eld76_damper_RR": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 88,
+    "source": "L67 mechanical study",
+    "vertices": 48,
+    "materials": [
+      "eld76_mechanical"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        -0.6534513,
+        1.5451157,
+        0.2800606
+      ],
+      [
+        -0.4464988,
+        1.6721565,
+        0.5766972
+      ]
+    ]
+  },
+  "eld76_damper_rod_FL": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 88,
+    "source": "L67 mechanical study",
+    "vertices": 48,
+    "materials": [
+      "eld76_chrome",
+      "eld76_mechanical"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        0.466,
+        -1.6003481,
+        0.4974629
+      ],
+      [
+        0.5503999,
+        -1.5538179,
+        0.7241823
+      ]
+    ]
+  },
+  "eld76_damper_rod_FR": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 88,
+    "source": "L67 mechanical study",
+    "vertices": 48,
+    "materials": [
+      "eld76_chrome",
+      "eld76_mechanical"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        -0.550369,
+        -1.6003785,
+        0.4974639
+      ],
+      [
+        -0.466,
+        -1.5538179,
+        0.7241823
+      ]
+    ]
+  },
+  "eld76_damper_rod_RL": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 132,
+    "source": "L67 mechanical study",
+    "vertices": 72,
+    "materials": [
+      "eld76_chrome",
+      "eld76_mechanical",
+      "eld76_tire"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        0.3455488,
+        1.5893888,
+        0.4986908
+      ],
+      [
+        0.534356,
+        1.7121193,
+        0.7539394
+      ]
+    ]
+  },
+  "eld76_damper_rod_RR": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 132,
+    "source": "L67 mechanical study",
+    "vertices": 72,
+    "materials": [
+      "eld76_chrome",
+      "eld76_mechanical",
+      "eld76_tire"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        -0.5335,
+        1.5885829,
+        0.499024
+      ],
+      [
+        -0.3455488,
+        1.7129254,
+        0.7539394
+      ]
+    ]
+  },
+  "eld76_dashboard": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 16572,
+    "source": "47:Heck [24]; 47:Heck [99, 164, 165]; 47:Heck [56, 58]; 47:Heck [201]; 47:Heck [145, 146]",
+    "vertices": 8288,
+    "materials": [
+      "eld76_dashboard",
+      "eld76_wood",
+      "eld76_chrome",
+      "eld76_leather"
+    ],
+    "collection": "03 Interior",
+    "bounds": [
+      [
+        -0.8513368,
+        -1.0130777,
+        0.7822892
+      ],
+      [
+        0.8513166,
+        -0.2036452,
+        1.3654598
+      ]
+    ]
+  },
+  "eld76_door_L": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 23290,
+    "source": "47:linke_tür [0, 3]; 47:linke_tür [1, 4, 5, 6, 7]; 47:linke_tür [2]; 47:linke_tür [9, 10, 11, 13, 15, 17, 19, 20, 21, 23, 29]; 47:linke_tür [12, 14, 16, 22, 27, 30, 31, 32, 33]",
+    "vertices": 11679,
+    "materials": [
+      "eld76_leather",
+      "eld76_wood",
+      "eld76_chrome",
+      "eld76_main",
+      "eld76_satin"
+    ],
+    "collection": "01 Body",
+    "bounds": [
+      [
+        0.7162442,
+        -0.9082624,
+        0.3378249
+      ],
+      [
+        1.0135,
+        0.5301461,
+        1.0129377
+      ]
+    ]
+  },
+  "eld76_door_R": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 24034,
+    "source": "47:rechte?t[r [0, 3]; 47:rechte?t[r [1, 4, 5, 6, 7]; 47:rechte?t[r [2]; 47:rechte?t[r [9, 10, 11, 13, 16, 18, 20, 21, 22, 24, 31]; 47:rechte?t[r [12, 14, 15, 17, 23, 25, 26]",
+    "vertices": 12047,
+    "materials": [
+      "eld76_leather",
+      "eld76_wood",
+      "eld76_chrome",
+      "eld76_main",
+      "eld76_satin"
+    ],
+    "collection": "01 Body",
+    "bounds": [
+      [
+        -1.0135,
+        -0.9082629,
+        0.3378249
+      ],
+      [
+        -0.7162392,
+        0.5301453,
+        1.0129377
+      ]
+    ]
+  },
+  "eld76_door_glass_L": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 198,
+    "source": "L67 | fitted detail",
+    "vertices": 101,
+    "materials": [
+      "eld76_glass"
+    ],
+    "collection": "09 Closed",
+    "bounds": [
+      [
+        0.6729966,
+        -0.6750163,
+        0.9719483
+      ],
+      [
+        0.8973828,
+        0.5300003,
+        1.3623674
+      ]
+    ]
+  },
+  "eld76_door_glass_R": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 198,
+    "source": "L67 | fitted detail",
+    "vertices": 101,
+    "materials": [
+      "eld76_glass"
+    ],
+    "collection": "09 Closed",
+    "bounds": [
+      [
+        -0.8972402,
+        -0.675006,
+        0.9720252
+      ],
+      [
+        -0.6729966,
+        0.5300009,
+        1.3623497
+      ]
+    ]
+  },
+  "eld76_door_reveal_L": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 272,
+    "source": "L67 | fitted detail",
+    "vertices": 140,
+    "materials": [
+      "eld76_reveal"
+    ],
+    "collection": "01 Body",
+    "bounds": [
+      [
+        0.9394099,
+        -0.909686,
+        0.3546589
+      ],
+      [
+        1.0005291,
+        0.5317988,
+        0.9783521
+      ]
+    ]
+  },
+  "eld76_door_reveal_R": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 272,
+    "source": "L67 | fitted detail",
+    "vertices": 140,
+    "materials": [
+      "eld76_reveal"
+    ],
+    "collection": "01 Body",
+    "bounds": [
+      [
+        -1.0004694,
+        -0.909818,
+        0.3547433
+      ],
+      [
+        -0.9393588,
+        0.5317988,
+        0.9780886
+      ]
+    ]
+  },
+  "eld76_downpipe_L": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 2300,
+    "source": "L67 | UPP study",
+    "vertices": 1172,
+    "materials": [
+      "eld76_grille",
+      "eld76_cast_iron",
+      "eld76_satin"
+    ],
+    "collection": "05 Chassis",
+    "bounds": [
+      [
+        0.0999593,
+        -1.4310248,
+        0.1898056
+      ],
+      [
+        0.6087914,
+        -0.6435444,
+        0.6080265
+      ]
+    ]
+  },
+  "eld76_drag_link": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 2224,
+    "source": "L67 | UPP study",
+    "vertices": 1140,
+    "materials": [
+      "eld76_cast_iron",
+      "eld76_satin",
+      "eld76_grille",
+      "eld76_tire"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        -0.43,
+        -1.9450001,
+        0.248
+      ],
+      [
+        0.43,
+        -1.8010001,
+        0.3758755
+      ]
+    ]
+  },
+  "eld76_emblem_hood": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 3396,
+    "source": "47:Object003 None",
+    "vertices": 1706,
+    "materials": [
+      "eld76_chrome",
+      "eld76_crest"
+    ],
+    "collection": "02 Brightwork",
+    "bounds": [
+      [
+        -0.038603,
+        -2.6284504,
+        0.975631
+      ],
+      [
+        0.0387425,
+        -2.6204338,
+        1.0550355
+      ]
+    ]
+  },
+  "eld76_endlink_FL": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 44,
+    "source": "L67 mechanical study",
+    "vertices": 24,
+    "materials": [
+      "eld76_satin"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        0.6263248,
+        -1.8096967,
+        0.2377865
+      ],
+      [
+        0.6536752,
+        -1.7913036,
+        0.2893135
+      ]
+    ]
+  },
+  "eld76_endlink_FR": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 44,
+    "source": "L67 mechanical study",
+    "vertices": 24,
+    "materials": [
+      "eld76_satin"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        -0.6536763,
+        -1.8096954,
+        0.2377866
+      ],
+      [
+        -0.6263238,
+        -1.7913049,
+        0.2893135
+      ]
+    ]
+  },
+  "eld76_endlink_RL": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 44,
+    "source": "L67 mechanical study",
+    "vertices": 24,
+    "materials": [
+      "eld76_satin"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        0.6263248,
+        1.4473037,
+        0.2394426
+      ],
+      [
+        0.6536752,
+        1.4656965,
+        0.4065574
+      ]
+    ]
+  },
+  "eld76_endlink_RR": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 44,
+    "source": "L67 mechanical study",
+    "vertices": 24,
+    "materials": [
+      "eld76_satin"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        -0.6536763,
+        1.4473047,
+        0.2394429
+      ],
+      [
+        -0.6263238,
+        1.4656954,
+        0.4065571
+      ]
+    ]
+  },
+  "eld76_engine_500": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 2536,
+    "source": "L67 mechanical study",
+    "vertices": 1336,
+    "materials": [
+      "eld76_engine",
+      "eld76_satin",
+      "eld76_grille",
+      "eld76_tire",
+      "eld76_mechanical"
+    ],
+    "collection": "04 Powertrain",
+    "bounds": [
+      [
+        -0.4305,
+        -2.0535002,
+        0.376
+      ],
+      [
+        0.411184,
+        -1.3685001,
+        0.8299677
+      ]
+    ]
+  },
+  "eld76_enginebay": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 2998,
+    "source": "L67 mechanical study",
+    "vertices": 1569,
+    "materials": [
+      "eld76_black",
+      "eld76_satin",
+      "eld76_grille",
+      "eld76_mechanical",
+      "eld76_tire",
+      "eld76_whitewall",
+      "eld76_tail"
+    ],
+    "collection": "04 Powertrain",
+    "bounds": [
+      [
+        -0.8315001,
+        -2.4617453,
+        0.3212056
+      ],
+      [
+        0.8315001,
+        -0.9535002,
+        0.9367155
+      ]
+    ]
+  },
+  "eld76_exhaust": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 1008,
+    "source": "L67 mechanical study",
+    "vertices": 518,
+    "materials": [
+      "eld76_grille",
+      "eld76_satin",
+      "eld76_black"
+    ],
+    "collection": "05 Chassis",
+    "bounds": [
+      [
+        -0.6047451,
+        -1.4181863,
+        0.1907784
+      ],
+      [
+        0.4720001,
+        2.699548,
+        0.5292528
+      ]
+    ]
+  },
+  "eld76_extension_R": {
+    "role": "prop",
+    "pivot": [
+      0.22200001776218414,
+      -1.7110000848770142,
+      0.36500000953674316
+    ],
+    "axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "triangles": 380,
+    "source": "L67 | UPP study",
+    "vertices": 192,
+    "materials": [
+      "eld76_satin"
+    ],
+    "collection": "04 Powertrain",
+    "bounds": [
+      [
+        -0.313,
+        -1.7600001,
+        0.316
+      ],
+      [
+        0.084,
+        -1.6620001,
+        0.414
+      ]
+    ]
+  },
+  "eld76_fan": {
+    "role": "prop",
+    "pivot": [
+      0.0,
+      -2.2730002403259277,
+      0.5750000476837158
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "triangles": 800,
+    "source": "L67 mechanical study",
+    "vertices": 416,
+    "materials": [
+      "eld76_satin",
+      "eld76_black"
+    ],
+    "collection": "04 Powertrain",
+    "bounds": [
+      [
+        -0.199771,
+        -2.3080003,
+        0.3661277
+      ],
+      [
+        0.2075,
+        -2.2210002,
+        0.7838724
+      ]
+    ]
+  },
+  "eld76_fender_FL": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 7424,
+    "source": "47:Heck [46, 116, 72]; 47:Heck [76]; 47:Heck [97]; 47:Heck [153]; 47:Heck [172, 173]",
+    "vertices": 3728,
+    "materials": [
+      "eld76_main",
+      "eld76_chrome"
+    ],
+    "collection": "01 Body",
+    "bounds": [
+      [
+        0.4475619,
+        -2.7725339,
+        0.3275673
+      ],
+      [
+        1.0032759,
+        -0.8380488,
+        0.981779
+      ]
+    ]
+  },
+  "eld76_fender_FR": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 7424,
+    "source": "47:Heck [45, 115, 71]; 47:Heck [75]; 47:Heck [96]; 47:Heck [149]; 47:Heck [169, 170]",
+    "vertices": 3728,
+    "materials": [
+      "eld76_main",
+      "eld76_chrome"
+    ],
+    "collection": "01 Body",
+    "bounds": [
+      [
+        -1.003276,
+        -2.7725332,
+        0.3275672
+      ],
+      [
+        -0.4475635,
+        -0.8380482,
+        0.9818163
+      ]
+    ]
+  },
+  "eld76_final_drive": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 3156,
+    "source": "L67 | UPP study",
+    "vertices": 1676,
+    "materials": [
+      "eld76_cast_iron",
+      "eld76_cast_alloy",
+      "eld76_cadillac_blue",
+      "eld76_satin",
+      "eld76_grille"
+    ],
+    "collection": "04 Powertrain",
+    "bounds": [
+      [
+        0.06918,
+        -1.8406425,
+        0.237
+      ],
+      [
+        0.37482,
+        -1.5813577,
+        0.4835472
+      ]
+    ]
+  },
+  "eld76_frame": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 2684,
+    "source": "L67 mechanical study",
+    "vertices": 1440,
+    "materials": [
+      "eld76_chassis",
+      "eld76_tire"
+    ],
+    "collection": "05 Chassis",
+    "bounds": [
+      [
+        -0.8110001,
+        -2.4453912,
+        0.1506574
+      ],
+      [
+        0.8110001,
+        2.524806,
+        0.648
+      ]
+    ]
+  },
+  "eld76_fuel_door": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 670,
+    "source": "47:Heck [144]",
+    "vertices": 337,
+    "materials": [
+      "eld76_black"
+    ],
+    "collection": "02 Brightwork",
+    "bounds": [
+      [
+        -0.1824328,
+        2.6940439,
+        0.4954132
+      ],
+      [
+        0.1824349,
+        2.727958,
+        0.648365
+      ]
+    ]
+  },
+  "eld76_fueltank": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 1216,
+    "source": "L67 mechanical study",
+    "vertices": 630,
+    "materials": [
+      "eld76_satin",
+      "eld76_mechanical"
+    ],
+    "collection": "05 Chassis",
+    "bounds": [
+      [
+        -0.4740001,
+        2.0015001,
+        0.2617
+      ],
+      [
+        0.4740001,
+        2.6736217,
+        0.4423213
+      ]
+    ]
+  },
+  "eld76_gauges": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 24,
+    "source": "47:Heck [237, 242]",
+    "vertices": 16,
+    "materials": [
+      "eld76_atlas",
+      "eld76_glass"
+    ],
+    "collection": "03 Interior",
+    "bounds": [
+      [
+        0.2763371,
+        -0.6783223,
+        1.0132855
+      ],
+      [
+        0.5331485,
+        -0.6428245,
+        1.0605551
+      ]
+    ]
+  },
+  "eld76_grille": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 37746,
+    "source": "47:Heck [1]; 47:Heck [61]; 47:Heck [0]; 47:Heck [107]",
+    "vertices": 18101,
+    "materials": [
+      "eld76_chrome",
+      "eld76_grille",
+      "eld76_black"
+    ],
+    "collection": "02 Brightwork",
+    "bounds": [
+      [
+        -0.4495006,
+        -2.7592034,
+        0.2692516
+      ],
+      [
+        0.4495168,
+        -2.4939573,
+        0.8211707
+      ]
+    ]
+  },
+  "eld76_halfshaft_L": {
+    "role": "prop",
+    "pivot": [
+      0.40300002694129944,
+      -1.7110000848770142,
+      0.36500000953674316
+    ],
+    "axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "triangles": 284,
+    "source": "L67 | UPP study",
+    "vertices": 144,
+    "materials": [
+      "eld76_satin"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        0.394,
+        -1.7300001,
+        0.346
+      ],
+      [
+        0.6760001,
+        -1.692,
+        0.384
+      ]
+    ]
+  },
+  "eld76_halfshaft_R": {
+    "role": "prop",
+    "pivot": [
+      -0.34800001978874207,
+      -1.7110000848770142,
+      0.36500000953674316
+    ],
+    "axis": [
+      -1.0,
+      -0.0,
+      -0.0
+    ],
+    "triangles": 752,
+    "source": "L67 | UPP study",
+    "vertices": 384,
+    "materials": [
+      "eld76_satin",
+      "eld76_tire",
+      "eld76_cast_iron"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        -0.6760001,
+        -1.7500001,
+        0.326
+      ],
+      [
+        -0.339,
+        -1.6720001,
+        0.404
+      ]
+    ]
+  },
+  "eld76_headlight_L": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 4944,
+    "source": "47:Heck [21]; 47:Heck [160, 161]",
+    "vertices": 2474,
+    "materials": [
+      "eld76_chrome",
+      "eld76_atlas"
+    ],
+    "collection": "02 Brightwork",
+    "bounds": [
+      [
+        0.4794166,
+        -2.5883012,
+        0.6160243
+      ],
+      [
+        0.8635716,
+        -2.5017381,
+        0.7776917
+      ]
+    ]
+  },
+  "eld76_headlight_R": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 4944,
+    "source": "47:Heck [20]; 47:Heck [158, 159]",
+    "vertices": 2474,
+    "materials": [
+      "eld76_chrome",
+      "eld76_atlas"
+    ],
+    "collection": "02 Brightwork",
+    "bounds": [
+      [
+        -0.8635728,
+        -2.5883005,
+        0.6160243
+      ],
+      [
+        -0.4794179,
+        -2.5017376,
+        0.7776917
+      ]
+    ]
+  },
+  "eld76_headlight_glass_L": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 5676,
+    "source": "47:Heck [5, 6]",
+    "vertices": 2842,
+    "materials": [
+      "eld76_atlas",
+      "eld76_lens"
+    ],
+    "collection": "02 Brightwork",
+    "bounds": [
+      [
+        0.4957081,
+        -2.5876026,
+        0.641691
+      ],
+      [
+        0.8476673,
+        -2.583539,
+        0.7580163
+      ]
+    ]
+  },
+  "eld76_headlight_glass_R": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 5676,
+    "source": "47:Heck [3, 4]",
+    "vertices": 2842,
+    "materials": [
+      "eld76_atlas",
+      "eld76_lens"
+    ],
+    "collection": "02 Brightwork",
+    "bounds": [
+      [
+        -0.8476688,
+        -2.5876021,
+        0.6416909
+      ],
+      [
+        -0.4957096,
+        -2.5835383,
+        0.758016
+      ]
+    ]
+  },
+  "eld76_hood": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 9256,
+    "source": "47:Motorhaube None",
+    "vertices": 4630,
+    "materials": [
+      "eld76_main"
+    ],
+    "collection": "01 Body",
+    "bounds": [
+      [
+        -0.9478334,
+        -2.7540572,
+        0.8181884
+      ],
+      [
+        0.9478539,
+        -0.807675,
+        1.0607325
+      ]
+    ]
+  },
+  "eld76_hood_spear": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 1410,
+    "source": "L67 | fitted detail",
+    "vertices": 707,
+    "materials": [
+      "eld76_chrome"
+    ],
+    "collection": "01 Body",
+    "bounds": [
+      [
+        -0.0103,
+        -2.6940002,
+        0.9655993
+      ],
+      [
+        0.0103,
+        -1.325,
+        1.0545866
+      ]
+    ]
+  },
+  "eld76_hubcap_FL": {
+    "role": "wheel",
+    "pivot": [
+      0.8090000152587891,
+      -1.7109999656677246,
+      0.36500000953674316
+    ],
+    "axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "triangles": 3146,
+    "source": "47:Ebene042 [2]; 47:Ebene042 [3]; 47:Ebene042 [4]",
+    "vertices": 1579,
+    "materials": [
+      "eld76_chrome",
+      "eld76_crest",
+      "eld76_main"
+    ],
+    "collection": "07 Wheels",
+    "bounds": [
+      [
+        0.8693193,
+        -1.8400488,
+        0.2348912
+      ],
+      [
+        0.9127367,
+        -1.5801879,
+        0.4951106
+      ]
+    ]
+  },
+  "eld76_hubcap_FR": {
+    "role": "wheel",
+    "pivot": [
+      -0.8090000152587891,
+      -1.7109999656677246,
+      0.36500000953674316
+    ],
+    "axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "triangles": 3146,
+    "source": "47:Ebene01 [2]; 47:Ebene01 [3]; 47:Ebene01 [4]",
+    "vertices": 1579,
+    "materials": [
+      "eld76_chrome",
+      "eld76_crest",
+      "eld76_main"
+    ],
+    "collection": "07 Wheels",
+    "bounds": [
+      [
+        -0.912468,
+        -1.8407071,
+        0.2366021
+      ],
+      [
+        -0.8692471,
+        -1.5805343,
+        0.4964163
+      ]
+    ]
+  },
+  "eld76_hubcap_RL": {
+    "role": "wheel",
+    "pivot": [
+      0.8075000047683716,
+      1.496999979019165,
+      0.36500000953674316
+    ],
+    "axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "triangles": 3146,
+    "source": "47:Ebene041 [2]; 47:Ebene041 [3]; 47:Ebene041 [4]",
+    "vertices": 1579,
+    "materials": [
+      "eld76_chrome",
+      "eld76_crest",
+      "eld76_main"
+    ],
+    "collection": "07 Wheels",
+    "bounds": [
+      [
+        0.8679152,
+        1.3658613,
+        0.2356157
+      ],
+      [
+        0.9113322,
+        1.6256523,
+        0.4953888
+      ]
+    ]
+  },
+  "eld76_hubcap_RR": {
+    "role": "wheel",
+    "pivot": [
+      -0.8075000047683716,
+      1.496999979019165,
+      0.36500000953674316
+    ],
+    "axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "triangles": 3146,
+    "source": "47:Ebene040 [2]; 47:Ebene040 [3]; 47:Ebene040 [4]",
+    "vertices": 1579,
+    "materials": [
+      "eld76_chrome",
+      "eld76_crest",
+      "eld76_main"
+    ],
+    "collection": "07 Wheels",
+    "bounds": [
+      [
+        -0.9110609,
+        1.3661662,
+        0.2365849
+      ],
+      [
+        -0.8678398,
+        1.6263698,
+        0.4964301
+      ]
+    ]
+  },
+  "eld76_idler_arm": {
+    "role": "prop",
+    "pivot": [
+      -0.26500001549720764,
+      -2.06000018119812,
+      0.31700000166893005
+    ],
+    "axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "triangles": 520,
+    "source": "L67 | UPP study",
+    "vertices": 270,
+    "materials": [
+      "eld76_cast_iron",
+      "eld76_satin",
+      "eld76_grille"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        -0.3,
+        -2.095,
+        0.27351
+      ],
+      [
+        -0.23,
+        -1.8800001,
+        0.329
+      ]
+    ]
+  },
+  "eld76_idler_bracket": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 412,
+    "source": "L67 | UPP study",
+    "vertices": 220,
+    "materials": [
+      "eld76_cast_iron",
+      "eld76_satin",
+      "eld76_grille"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        -0.40467,
+        -2.1137493,
+        0.317
+      ],
+      [
+        -0.231,
+        -2.0063255,
+        0.4194948
+      ]
+    ]
+  },
+  "eld76_instrument_bezel": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 224,
+    "source": "L67 | fitted detail",
+    "vertices": 112,
+    "materials": [
+      "eld76_black",
+      "eld76_chrome"
+    ],
+    "collection": "03 Interior",
+    "bounds": [
+      [
+        0.2731529,
+        -0.674823,
+        1.0087372
+      ],
+      [
+        0.5359921,
+        -0.638753,
+        1.0631934
+      ]
+    ]
+  },
+  "eld76_interior": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 18492,
+    "source": "47:Heck [47]; 47:Heck [43]; 47:Heck [52, 53]; 47:Heck [33, 34, 77, 78]; 47:Heck [83, 84]; 47:Heck [85, 86, 151, 152, 155, 156]",
+    "vertices": 9268,
+    "materials": [
+      "eld76_carpet",
+      "eld76_dashboard",
+      "eld76_leather",
+      "eld76_satin"
+    ],
+    "collection": "03 Interior",
+    "bounds": [
+      [
+        -0.9349311,
+        -1.0456011,
+        0.3233675
+      ],
+      [
+        0.934932,
+        1.3302884,
+        1.0360796
+      ]
+    ]
+  },
+  "eld76_knuckle_FL": {
+    "role": "prop",
+    "pivot": [
+      0.6680000424385071,
+      -1.7110000848770142,
+      0.36500000953674316
+    ],
+    "axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "triangles": 1656,
+    "source": "L67 | UPP study",
+    "vertices": 856,
+    "materials": [
+      "eld76_cast_iron",
+      "eld76_tire",
+      "eld76_satin",
+      "eld76_grille"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        0.6390001,
+        -1.7827262,
+        0.236
+      ],
+      [
+        0.728,
+        -1.639274,
+        0.494
+      ]
+    ]
+  },
+  "eld76_knuckle_FR": {
+    "role": "prop",
+    "pivot": [
+      -0.6680000424385071,
+      -1.7110000848770142,
+      0.36500000953674316
+    ],
+    "axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "triangles": 1656,
+    "source": "L67 | UPP study",
+    "vertices": 856,
+    "materials": [
+      "eld76_cast_iron",
+      "eld76_tire",
+      "eld76_satin",
+      "eld76_grille"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        -0.728,
+        -1.7827262,
+        0.236
+      ],
+      [
+        -0.6390001,
+        -1.639274,
+        0.494
+      ]
+    ]
+  },
+  "eld76_knuckle_RL": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 152,
+    "source": "L67 mechanical study",
+    "vertices": 80,
+    "materials": [
+      "eld76_mechanical"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        0.6355003,
+        1.4429083,
+        0.2318768
+      ],
+      [
+        0.7235,
+        1.5510919,
+        0.4961233
+      ]
+    ]
+  },
+  "eld76_knuckle_RR": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 152,
+    "source": "L67 mechanical study",
+    "vertices": 80,
+    "materials": [
+      "eld76_mechanical"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        -0.7235,
+        1.4429083,
+        0.2318768
+      ],
+      [
+        -0.6355003,
+        1.5510919,
+        0.4961233
+      ]
+    ]
+  },
+  "eld76_lamp_seals_L": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 192,
+    "source": "L67 | fitted detail",
+    "vertices": 96,
+    "materials": [
+      "eld76_vinyl"
+    ],
+    "collection": "02 Brightwork",
+    "bounds": [
+      [
+        0.4911077,
+        -2.5910001,
+        0.6365944
+      ],
+      [
+        0.8526106,
+        -2.585,
+        0.762861
+      ]
+    ]
+  },
+  "eld76_lamp_seals_R": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 192,
+    "source": "L67 | fitted detail",
+    "vertices": 96,
+    "materials": [
+      "eld76_vinyl"
+    ],
+    "collection": "02 Brightwork",
+    "bounds": [
+      [
+        -0.8526106,
+        -2.5910001,
+        0.6364716
+      ],
+      [
+        -0.4911077,
+        -2.585,
+        0.7628572
+      ]
+    ]
+  },
+  "eld76_link_R_lower_L": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 284,
+    "source": "L67 mechanical study",
+    "vertices": 152,
+    "materials": [
+      "eld76_mechanical",
+      "eld76_satin"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        0.5499789,
+        0.7568133,
+        0.2251657
+      ],
+      [
+        0.6680954,
+        1.5350231,
+        0.3460745
+      ]
+    ]
+  },
+  "eld76_link_R_lower_R": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 284,
+    "source": "L67 mechanical study",
+    "vertices": 152,
+    "materials": [
+      "eld76_mechanical",
+      "eld76_satin"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        -0.6680954,
+        0.7568133,
+        0.2251657
+      ],
+      [
+        -0.5499789,
+        1.5350231,
+        0.3460745
+      ]
+    ]
+  },
+  "eld76_link_R_upper_L": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 284,
+    "source": "L67 mechanical study",
+    "vertices": 152,
+    "materials": [
+      "eld76_mechanical",
+      "eld76_satin"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        0.1397493,
+        0.7585574,
+        0.3247409
+      ],
+      [
+        0.4440491,
+        1.5347708,
+        0.463893
+      ]
+    ]
+  },
+  "eld76_link_R_upper_R": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 284,
+    "source": "L67 mechanical study",
+    "vertices": 152,
+    "materials": [
+      "eld76_mechanical",
+      "eld76_satin"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        -0.4440491,
+        0.7585574,
+        0.3247409
+      ],
+      [
+        -0.1397493,
+        1.5347708,
+        0.463893
+      ]
+    ]
+  },
+  "eld76_mirror_L": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 10366,
+    "source": "47:linke_tür [8, 18, 24, 25, 26, 28, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43]; 47:linke_tür [44]",
+    "vertices": 5189,
+    "materials": [
+      "eld76_chrome",
+      "eld76_lights"
+    ],
+    "collection": "02 Brightwork",
+    "bounds": [
+      [
+        0.9277246,
+        -0.533018,
+        0.9746512
+      ],
+      [
+        1.1468805,
+        -0.412277,
+        1.0866699
+      ]
+    ]
+  },
+  "eld76_mirror_R": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 13604,
+    "source": "47:rechte?t[r [8, 19, 27, 28, 29, 30, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41]; 47:rechte?t[r [42]",
+    "vertices": 6814,
+    "materials": [
+      "eld76_chrome",
+      "eld76_lights"
+    ],
+    "collection": "02 Brightwork",
+    "bounds": [
+      [
+        -1.1468813,
+        -0.5330185,
+        0.9746512
+      ],
+      [
+        -0.9277254,
+        -0.4122774,
+        1.0866699
+      ]
+    ]
+  },
+  "eld76_mirror_center": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 806,
+    "source": "47:Heck [130]",
+    "vertices": 405,
+    "materials": [
+      "eld76_black",
+      "eld76_chrome"
+    ],
+    "collection": "03 Interior",
+    "bounds": [
+      [
+        -0.0989131,
+        -0.4168084,
+        1.2727914
+      ],
+      [
+        0.0989132,
+        -0.374144,
+        1.361349
+      ]
+    ]
+  },
+  "eld76_morse_chain": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 9400,
+    "source": "L67 | UPP study",
+    "vertices": 4996,
+    "materials": [
+      "eld76_satin",
+      "eld76_grille",
+      "eld76_cast_iron",
+      "eld76_cast_alloy"
+    ],
+    "collection": "04 Powertrain",
+    "bounds": [
+      [
+        -0.0909967,
+        -1.1800001,
+        0.2580033
+      ],
+      [
+        0.3559968,
+        -1.125,
+        0.5959968
+      ]
+    ]
+  },
+  "eld76_parking_optics_L": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 864,
+    "source": "L67 | fitted detail",
+    "vertices": 518,
+    "materials": [
+      "eld76_brass",
+      "eld76_reflector"
+    ],
+    "collection": "02 Brightwork",
+    "bounds": [
+      [
+        0.5748149,
+        -2.7854519,
+        0.3350196
+      ],
+      [
+        0.9545455,
+        -2.6074309,
+        0.8146577
+      ]
+    ]
+  },
+  "eld76_parking_optics_R": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 864,
+    "source": "L67 | fitted detail",
+    "vertices": 518,
+    "materials": [
+      "eld76_brass",
+      "eld76_reflector"
+    ],
+    "collection": "02 Brightwork",
+    "bounds": [
+      [
+        -0.9545455,
+        -2.7854507,
+        0.3350193
+      ],
+      [
+        -0.5749308,
+        -2.6074309,
+        0.8146576
+      ]
+    ]
+  },
+  "eld76_pedal_brake": {
+    "role": "prop",
+    "pivot": [
+      0.4193139970302582,
+      -0.9357168674468994,
+      0.49763405323028564
+    ],
+    "axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "triangles": 462,
+    "source": "47:Heck [175]",
+    "vertices": 233,
+    "materials": [
+      "eld76_tire"
+    ],
+    "collection": "03 Interior",
+    "bounds": [
+      [
+        0.3109054,
+        -0.9360999,
+        0.4326783
+      ],
+      [
+        0.5275581,
+        -0.8305643,
+        0.4972583
+      ]
+    ]
+  },
+  "eld76_pedal_gas": {
+    "role": "prop",
+    "pivot": [
+      0.23371601104736328,
+      -0.9347273707389832,
+      0.5755984783172607
+    ],
+    "axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "triangles": 494,
+    "source": "47:Heck [174]",
+    "vertices": 249,
+    "materials": [
+      "eld76_tire"
+    ],
+    "collection": "03 Interior",
+    "bounds": [
+      [
+        0.1891642,
+        -0.9344281,
+        0.3468421
+      ],
+      [
+        0.2774404,
+        -0.7987493,
+        0.5754812
+      ]
+    ]
+  },
+  "eld76_pedal_parking": {
+    "role": "prop",
+    "pivot": [
+      0.7581040859222412,
+      -0.8743671178817749,
+      0.471206396818161
+    ],
+    "axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "triangles": 240,
+    "source": "47:Heck [206]",
+    "vertices": 122,
+    "materials": [
+      "eld76_tire"
+    ],
+    "collection": "03 Interior",
+    "bounds": [
+      [
+        0.7223549,
+        -0.8740429,
+        0.3457057
+      ],
+      [
+        0.793133,
+        -0.7986351,
+        0.4707689
+      ]
+    ]
+  },
+  "eld76_pitman_arm": {
+    "role": "prop",
+    "pivot": [
+      0.26500001549720764,
+      -2.06000018119812,
+      0.31700000166893005
+    ],
+    "axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "triangles": 520,
+    "source": "L67 | UPP study",
+    "vertices": 270,
+    "materials": [
+      "eld76_cast_iron",
+      "eld76_satin",
+      "eld76_grille"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        0.23,
+        -2.095,
+        0.27351
+      ],
+      [
+        0.3,
+        -1.8800001,
+        0.329
+      ]
+    ]
+  },
+  "eld76_plate_F": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 670,
+    "source": "47:Heck [143]",
+    "vertices": 337,
+    "materials": [
+      "eld76_black"
+    ],
+    "collection": "02 Brightwork",
+    "bounds": [
+      [
+        -0.1824345,
+        -2.7481358,
+        0.2285596
+      ],
+      [
+        0.1824332,
+        -2.7283456,
+        0.4168444
+      ]
+    ]
+  },
+  "eld76_plate_surround": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 368,
+    "source": "L67 | fitted detail",
+    "vertices": 192,
+    "materials": [
+      "eld76_chrome",
+      "eld76_satin"
+    ],
+    "collection": "02 Brightwork",
+    "bounds": [
+      [
+        -0.1814224,
+        -2.753,
+        0.2282108
+      ],
+      [
+        0.1841412,
+        2.733,
+        0.6368321
+      ]
+    ]
+  },
+  "eld76_ps_plumbing": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 2324,
+    "source": "L67 | UPP study",
+    "vertices": 1192,
+    "materials": [
+      "eld76_tire",
+      "eld76_brass",
+      "eld76_cast_alloy"
+    ],
+    "collection": "04 Powertrain",
+    "bounds": [
+      [
+        0.3044498,
+        -2.0706651,
+        0.4425897
+      ],
+      [
+        0.5292062,
+        -1.1124545,
+        0.7779065
+      ]
+    ]
+  },
+  "eld76_ps_reservoir": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 516,
+    "source": "L67 | UPP study",
+    "vertices": 264,
+    "materials": [
+      "eld76_enamel",
+      "eld76_satin"
+    ],
+    "collection": "04 Powertrain",
+    "bounds": [
+      [
+        0.227,
+        -2.0960002,
+        0.482
+      ],
+      [
+        0.363,
+        -2.0080001,
+        0.671
+      ]
+    ]
+  },
+  "eld76_quarter_RL": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 4158,
+    "source": "47:Heck [49]; 47:Heck [70]; 47:Heck [154]",
+    "vertices": 2083,
+    "materials": [
+      "eld76_main",
+      "eld76_chrome"
+    ],
+    "collection": "01 Body",
+    "bounds": [
+      [
+        0.7925523,
+        0.5318636,
+        0.320933
+      ],
+      [
+        1.0124269,
+        2.7746167,
+        0.8061016
+      ]
+    ]
+  },
+  "eld76_quarter_RR": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 4158,
+    "source": "47:Heck [48]; 47:Heck [69]; 47:Heck [150]",
+    "vertices": 2083,
+    "materials": [
+      "eld76_main",
+      "eld76_chrome"
+    ],
+    "collection": "01 Body",
+    "bounds": [
+      [
+        -1.0124068,
+        0.5318595,
+        0.3209329
+      ],
+      [
+        -0.7925502,
+        2.7746174,
+        0.8061016
+      ]
+    ]
+  },
+  "eld76_quarter_glass_L": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 152,
+    "source": "L67 | fitted detail",
+    "vertices": 78,
+    "materials": [
+      "eld76_glass"
+    ],
+    "collection": "09 Closed",
+    "bounds": [
+      [
+        0.7094072,
+        0.5280004,
+        0.9720572
+      ],
+      [
+        0.8971921,
+        1.0819871,
+        1.3614734
+      ]
+    ]
+  },
+  "eld76_quarter_glass_R": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 152,
+    "source": "L67 | fitted detail",
+    "vertices": 78,
+    "materials": [
+      "eld76_glass"
+    ],
+    "collection": "09 Closed",
+    "bounds": [
+      [
+        -0.897,
+        0.5279889,
+        0.9720109
+      ],
+      [
+        -0.7096182,
+        1.0821013,
+        1.3613497
+      ]
+    ]
+  },
+  "eld76_radiator": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 716,
+    "source": "L67 mechanical study",
+    "vertices": 440,
+    "materials": [
+      "eld76_mechanical",
+      "eld76_grille",
+      "eld76_black",
+      "eld76_chrome"
+    ],
+    "collection": "04 Powertrain",
+    "bounds": [
+      [
+        -0.6450001,
+        -2.4550002,
+        0.3542484
+      ],
+      [
+        0.6450001,
+        -2.3070004,
+        0.7817087
+      ]
+    ]
+  },
+  "eld76_radio": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 4132,
+    "source": "47:Heck [103, 104, 105, 136, 137, 140, 141, 142, 157, 207, 208, 209, 210, 211, 212, 228, 229]",
+    "vertices": 2088,
+    "materials": [
+      "eld76_chrome",
+      "eld76_grille",
+      "eld76_black"
+    ],
+    "collection": "03 Interior",
+    "bounds": [
+      [
+        0.0255128,
+        -0.6638612,
+        0.9502235
+      ],
+      [
+        0.7746837,
+        -0.5680423,
+        0.9823703
+      ]
+    ]
+  },
+  "eld76_rear_panel": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 3582,
+    "source": "47:Heck [44]; 47:Heck [98]; 47:Heck [133]",
+    "vertices": 1793,
+    "materials": [
+      "eld76_main",
+      "eld76_chrome"
+    ],
+    "collection": "01 Body",
+    "bounds": [
+      [
+        -0.8021685,
+        2.6890976,
+        0.4503955
+      ],
+      [
+        0.8021705,
+        2.7827165,
+        0.6546886
+      ]
+    ]
+  },
+  "eld76_rearaxle": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 68,
+    "source": "L67 mechanical study",
+    "vertices": 36,
+    "materials": [
+      "eld76_mechanical"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        -0.7320001,
+        1.4442017,
+        0.3122017
+      ],
+      [
+        0.7320001,
+        1.5497984,
+        0.4177983
+      ]
+    ]
+  },
+  "eld76_rim_barrel_FL": {
+    "role": "wheel",
+    "pivot": [
+      0.8090000152587891,
+      -1.7109999656677246,
+      0.36500000953674316
+    ],
+    "axis": [
+      1,
+      0,
+      0
+    ],
+    "triangles": 2246,
+    "source": "L67 | fitted detail",
+    "vertices": 1133,
+    "materials": [
+      "eld76_grille",
+      "eld76_mechanical",
+      "eld76_satin"
+    ],
+    "collection": "07 Wheels",
+    "bounds": [
+      [
+        0.7239732,
+        -1.9129015,
+        0.1629439
+      ],
+      [
+        0.8800829,
+        -1.5091074,
+        0.5670562
+      ]
+    ]
+  },
+  "eld76_rim_barrel_FR": {
+    "role": "wheel",
+    "pivot": [
+      -0.8090000152587891,
+      -1.7109999656677246,
+      0.36500000953674316
+    ],
+    "axis": [
+      1,
+      0,
+      0
+    ],
+    "triangles": 2246,
+    "source": "L67 | fitted detail",
+    "vertices": 1133,
+    "materials": [
+      "eld76_grille",
+      "eld76_mechanical",
+      "eld76_satin"
+    ],
+    "collection": "07 Wheels",
+    "bounds": [
+      [
+        -0.8800829,
+        -1.9129015,
+        0.1629439
+      ],
+      [
+        -0.7239732,
+        -1.5091074,
+        0.5670562
+      ]
+    ]
+  },
+  "eld76_rim_barrel_RL": {
+    "role": "wheel",
+    "pivot": [
+      0.8075000047683716,
+      1.496999979019165,
+      0.36500000953674316
+    ],
+    "axis": [
+      1,
+      0,
+      0
+    ],
+    "triangles": 2246,
+    "source": "L67 | fitted detail",
+    "vertices": 1133,
+    "materials": [
+      "eld76_grille",
+      "eld76_mechanical",
+      "eld76_satin"
+    ],
+    "collection": "07 Wheels",
+    "bounds": [
+      [
+        0.7224805,
+        1.2951074,
+        0.1629534
+      ],
+      [
+        0.8785829,
+        1.698884,
+        0.5670467
+      ]
+    ]
+  },
+  "eld76_rim_barrel_RR": {
+    "role": "wheel",
+    "pivot": [
+      -0.8075000047683716,
+      1.496999979019165,
+      0.36500000953674316
+    ],
+    "axis": [
+      1,
+      0,
+      0
+    ],
+    "triangles": 2246,
+    "source": "L67 | fitted detail",
+    "vertices": 1133,
+    "materials": [
+      "eld76_grille",
+      "eld76_mechanical",
+      "eld76_satin"
+    ],
+    "collection": "07 Wheels",
+    "bounds": [
+      [
+        -0.8785829,
+        1.2951074,
+        0.1631101
+      ],
+      [
+        -0.7224805,
+        1.698884,
+        0.5670467
+      ]
+    ]
+  },
+  "eld76_rocker_bead_L": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 4112,
+    "source": "L67 | fitted detail",
+    "vertices": 2058,
+    "materials": [
+      "eld76_chrome"
+    ],
+    "collection": "02 Brightwork",
+    "bounds": [
+      [
+        0.9437625,
+        -1.212003,
+        0.3104156
+      ],
+      [
+        0.9819175,
+        1.044009,
+        0.391185
+      ]
+    ]
+  },
+  "eld76_rocker_bead_R": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 4112,
+    "source": "L67 | fitted detail",
+    "vertices": 2058,
+    "materials": [
+      "eld76_chrome"
+    ],
+    "collection": "02 Brightwork",
+    "bounds": [
+      [
+        -0.9819175,
+        -1.212003,
+        0.3104156
+      ],
+      [
+        -0.9437625,
+        1.044009,
+        0.391185
+      ]
+    ]
+  },
+  "eld76_roof_binding": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 4940,
+    "source": "L67 | fitted detail",
+    "vertices": 2494,
+    "materials": [
+      "eld76_vinyl",
+      "eld76_welt",
+      "eld76_chrome"
+    ],
+    "collection": "09 Closed",
+    "bounds": [
+      [
+        -0.8702086,
+        -0.4049996,
+        0.9547405
+      ],
+      [
+        0.8701249,
+        1.7849696,
+        1.4000477
+      ]
+    ]
+  },
+  "eld76_roof_well_seal": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 1608,
+    "source": "L67 | fitted detail",
+    "vertices": 810,
+    "materials": [
+      "eld76_canvas"
+    ],
+    "collection": "09 Closed",
+    "bounds": [
+      [
+        -0.883,
+        1.0817418,
+        0.8950039
+      ],
+      [
+        0.883,
+        1.7950001,
+        1.0202574
+      ]
+    ]
+  },
+  "eld76_rotor_FL": {
+    "role": "prop",
+    "pivot": [
+      0.8090000152587891,
+      -1.7110000848770142,
+      0.36500000953674316
+    ],
+    "axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "triangles": 3164,
+    "source": "L67 | UPP study",
+    "vertices": 1676,
+    "materials": [
+      "eld76_cast_iron",
+      "eld76_satin",
+      "eld76_grille"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        0.717,
+        -1.8510001,
+        0.225
+      ],
+      [
+        0.83337,
+        -1.5710001,
+        0.505
+      ]
+    ]
+  },
+  "eld76_rotor_FR": {
+    "role": "prop",
+    "pivot": [
+      -0.8090000152587891,
+      -1.7110000848770142,
+      0.36500000953674316
+    ],
+    "axis": [
+      -1.0,
+      -0.0,
+      -0.0
+    ],
+    "triangles": 3164,
+    "source": "L67 | UPP study",
+    "vertices": 1676,
+    "materials": [
+      "eld76_cast_iron",
+      "eld76_satin",
+      "eld76_grille"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        -0.83337,
+        -1.8510001,
+        0.225
+      ],
+      [
+        -0.717,
+        -1.5710001,
+        0.505
+      ]
+    ]
+  },
+  "eld76_rotor_RL": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 184,
+    "source": "L67 mechanical study",
+    "vertices": 96,
+    "materials": [
+      "eld76_satin",
+      "eld76_mechanical"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        0.7185,
+        1.3573002,
+        0.2253
+      ],
+      [
+        0.8305001,
+        1.6367,
+        0.5047
+      ]
+    ]
+  },
+  "eld76_rotor_RR": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 184,
+    "source": "L67 mechanical study",
+    "vertices": 96,
+    "materials": [
+      "eld76_satin",
+      "eld76_mechanical"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        -0.8305001,
+        1.3573002,
+        0.2253
+      ],
+      [
+        -0.7185,
+        1.6367,
+        0.5047
+      ]
+    ]
+  },
+  "eld76_saginaw_gear": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 1960,
+    "source": "L67 | UPP study",
+    "vertices": 1024,
+    "materials": [
+      "eld76_cast_iron",
+      "eld76_cast_alloy",
+      "eld76_satin",
+      "eld76_grille"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        0.205,
+        -2.1801989,
+        0.318
+      ],
+      [
+        0.3807,
+        -1.9605647,
+        0.4867
+      ]
+    ]
+  },
+  "eld76_script_L": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 5528,
+    "source": "47:Heck [166, 197, 198, 202, 204, 214, 215, 218, 220, 222, 223, 224, 230, 231, 234]",
+    "vertices": 2768,
+    "materials": [
+      "eld76_chrome"
+    ],
+    "collection": "02 Brightwork",
+    "bounds": [
+      [
+        1.0043516,
+        1.7517486,
+        0.7580384
+      ],
+      [
+        1.0079873,
+        1.853382,
+        0.7867264
+      ]
+    ]
+  },
+  "eld76_script_R": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 9048,
+    "source": "47:Heck [167, 199, 200, 203, 205, 216, 217, 219, 221, 225, 226, 227, 232, 233, 235]",
+    "vertices": 4534,
+    "materials": [
+      "eld76_chrome"
+    ],
+    "collection": "02 Brightwork",
+    "bounds": [
+      [
+        -1.0077329,
+        1.773365,
+        0.7566355
+      ],
+      [
+        -1.003386,
+        1.8727517,
+        0.7803289
+      ]
+    ]
+  },
+  "eld76_scuttle_wipers": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 2608,
+    "source": "L67 | fitted detail",
+    "vertices": 1316,
+    "materials": [
+      "eld76_vinyl",
+      "eld76_satin",
+      "eld76_mechanical"
+    ],
+    "collection": "02 Brightwork",
+    "bounds": [
+      [
+        -0.6475298,
+        -0.9024509,
+        1.0303019
+      ],
+      [
+        0.6473722,
+        -0.7526558,
+        1.1077009
+      ]
+    ]
+  },
+  "eld76_seat_F": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 9496,
+    "source": "47:Heck [19]; 47:Heck [51]",
+    "vertices": 4752,
+    "materials": [
+      "eld76_leather"
+    ],
+    "collection": "03 Interior",
+    "bounds": [
+      [
+        -0.7188841,
+        -0.2816942,
+        0.4321306
+      ],
+      [
+        0.7188867,
+        0.3412681,
+        0.7050228
+      ]
+    ]
+  },
+  "eld76_seat_FL": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 11744,
+    "source": "47:Heck [38]; 47:Heck [17]; 47:Heck [42]; 47:Heck [93]",
+    "vertices": 5878,
+    "materials": [
+      "eld76_leather",
+      "eld76_chrome"
+    ],
+    "collection": "03 Interior",
+    "bounds": [
+      [
+        0.0645615,
+        0.1502788,
+        0.4522377
+      ],
+      [
+        0.7296457,
+        0.498063,
+        1.0864438
+      ]
+    ]
+  },
+  "eld76_seat_FR": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 11744,
+    "source": "47:Heck [37]; 47:Heck [16]; 47:Heck [41]; 47:Heck [92]",
+    "vertices": 5878,
+    "materials": [
+      "eld76_leather",
+      "eld76_chrome"
+    ],
+    "collection": "03 Interior",
+    "bounds": [
+      [
+        -0.729607,
+        0.1502761,
+        0.452228
+      ],
+      [
+        -0.0644758,
+        0.4980669,
+        1.0864463
+      ]
+    ]
+  },
+  "eld76_seat_R": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 15844,
+    "source": "47:Heck [15, 18]",
+    "vertices": 7926,
+    "materials": [
+      "eld76_leather"
+    ],
+    "collection": "03 Interior",
+    "bounds": [
+      [
+        -0.773701,
+        0.4888036,
+        0.4082094
+      ],
+      [
+        0.7736624,
+        1.3080542,
+        1.0047671
+      ]
+    ]
+  },
+  "eld76_shift_lever": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 736,
+    "source": "L67 | fitted detail",
+    "vertices": 376,
+    "materials": [
+      "eld76_chrome",
+      "eld76_wood",
+      "eld76_black"
+    ],
+    "collection": "03 Interior",
+    "bounds": [
+      [
+        0.1711449,
+        -0.5086699,
+        0.9233491
+      ],
+      [
+        0.6151909,
+        -0.4394561,
+        1.0541171
+      ]
+    ]
+  },
+  "eld76_sidemarker_L": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 1220,
+    "source": "47:Heck [139]; 47:Heck [177]",
+    "vertices": 615,
+    "materials": [
+      "eld76_chrome",
+      "eld76_atlas"
+    ],
+    "collection": "02 Brightwork",
+    "bounds": [
+      [
+        0.9915489,
+        -2.5153465,
+        0.6595194
+      ],
+      [
+        1.0103265,
+        -2.2025616,
+        0.7206188
+      ]
+    ]
+  },
+  "eld76_sidemarker_R": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 1220,
+    "source": "47:Heck [138]; 47:Heck [176]",
+    "vertices": 615,
+    "materials": [
+      "eld76_chrome",
+      "eld76_atlas"
+    ],
+    "collection": "02 Brightwork",
+    "bounds": [
+      [
+        -1.0103273,
+        -2.5153453,
+        0.6595194
+      ],
+      [
+        -0.99155,
+        -2.2025607,
+        0.7206188
+      ]
+    ]
+  },
+  "eld76_skirt_RL": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 1308,
+    "source": "L67 | fitted detail",
+    "vertices": 656,
+    "materials": [
+      "eld76_main"
+    ],
+    "collection": "10 Skirts",
+    "bounds": [
+      [
+        0.9713427,
+        1.0786909,
+        0.3379196
+      ],
+      [
+        1.0040001,
+        1.9832566,
+        0.6854509
+      ]
+    ]
+  },
+  "eld76_skirt_RR": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 1308,
+    "source": "L67 | fitted detail",
+    "vertices": 656,
+    "materials": [
+      "eld76_main"
+    ],
+    "collection": "10 Skirts",
+    "bounds": [
+      [
+        -1.0040001,
+        1.0786909,
+        0.3379196
+      ],
+      [
+        -0.9713427,
+        1.9832566,
+        0.6854509
+      ]
+    ]
+  },
+  "eld76_skirt_moulding_RL": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 652,
+    "source": "L67 | fitted detail",
+    "vertices": 328,
+    "materials": [
+      "eld76_chrome"
+    ],
+    "collection": "10 Skirts",
+    "bounds": [
+      [
+        0.9700115,
+        1.0792669,
+        0.3307647
+      ],
+      [
+        0.987,
+        1.9827332,
+        0.3491603
+      ]
+    ]
+  },
+  "eld76_skirt_moulding_RR": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 652,
+    "source": "L67 | fitted detail",
+    "vertices": 328,
+    "materials": [
+      "eld76_chrome"
+    ],
+    "collection": "10 Skirts",
+    "bounds": [
+      [
+        -0.987,
+        1.0792669,
+        0.3307647
+      ],
+      [
+        -0.9700115,
+        1.9827332,
+        0.3491603
+      ]
+    ]
+  },
+  "eld76_spare": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 5724,
+    "source": "47:Heck [2]; 47:Heck [7]; 47:Heck [50]; 47:Heck [57]; 47:Heck [63]",
+    "vertices": 2868,
+    "materials": [
+      "eld76_whitewall",
+      "eld76_tire",
+      "eld76_chrome",
+      "eld76_crest",
+      "eld76_main",
+      "eld76_grille"
+    ],
+    "collection": "03 Interior",
+    "bounds": [
+      [
+        -0.7163608,
+        1.9407814,
+        0.394892
+      ],
+      [
+        -0.0043065,
+        2.663173,
+        0.6267853
+      ]
+    ]
+  },
+  "eld76_spring_R_L": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 1502,
+    "source": "L67 mechanical study",
+    "vertices": 757,
+    "materials": [
+      "eld76_mechanical"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        0.372,
+        1.4070001,
+        0.4002806
+      ],
+      [
+        0.552,
+        1.5870001,
+        0.7197195
+      ]
+    ]
+  },
+  "eld76_spring_R_R": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 1502,
+    "source": "L67 mechanical study",
+    "vertices": 757,
+    "materials": [
+      "eld76_mechanical"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        -0.552,
+        1.4070001,
+        0.4002806
+      ],
+      [
+        -0.372,
+        1.5870001,
+        0.7197195
+      ]
+    ]
+  },
+  "eld76_sprocket_drive": {
+    "role": "prop",
+    "pivot": [
+      0.0,
+      -1.1540000438690186,
+      0.5049999952316284
+    ],
+    "axis": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "triangles": 1708,
+    "source": "L67 | UPP study",
+    "vertices": 888,
+    "materials": [
+      "eld76_cast_iron",
+      "eld76_satin",
+      "eld76_grille"
+    ],
+    "collection": "04 Powertrain",
+    "bounds": [
+      [
+        -0.08,
+        -1.207,
+        0.425
+      ],
+      [
+        0.08,
+        -1.1270001,
+        0.585
+      ]
+    ]
+  },
+  "eld76_sprocket_driven": {
+    "role": "prop",
+    "pivot": [
+      0.26500001549720764,
+      -1.1540000438690186,
+      0.3490000069141388
+    ],
+    "axis": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "triangles": 1708,
+    "source": "L67 | UPP study",
+    "vertices": 888,
+    "materials": [
+      "eld76_cast_iron",
+      "eld76_satin",
+      "eld76_grille"
+    ],
+    "collection": "04 Powertrain",
+    "bounds": [
+      [
+        0.185,
+        -1.207,
+        0.269
+      ],
+      [
+        0.345,
+        -1.1270001,
+        0.429
+      ]
+    ]
+  },
+  "eld76_stabilizer_bracket": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 44,
+    "source": "L67 | UPP study",
+    "vertices": 24,
+    "materials": [
+      "eld76_cast_iron"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        0.1520562,
+        -2.0543633,
+        0.2122757
+      ],
+      [
+        0.1959438,
+        -1.9856945,
+        0.2626286
+      ]
+    ]
+  },
+  "eld76_starter_500": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 868,
+    "source": "L67 | UPP study",
+    "vertices": 440,
+    "materials": [
+      "eld76_cast_iron",
+      "eld76_cast_alloy",
+      "eld76_black"
+    ],
+    "collection": "04 Powertrain",
+    "bounds": [
+      [
+        -0.3429368,
+        -1.9901582,
+        0.305
+      ],
+      [
+        -0.168,
+        -1.3510001,
+        0.5122451
+      ]
+    ]
+  },
+  "eld76_steering_arm_L": {
+    "role": "prop",
+    "pivot": [
+      0.6680000424385071,
+      -1.7110000848770142,
+      0.36500000953674316
+    ],
+    "axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "triangles": 264,
+    "source": "L67 | UPP study",
+    "vertices": 136,
+    "materials": [
+      "eld76_cast_iron"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        0.671,
+        -1.8900001,
+        0.35
+      ],
+      [
+        0.729,
+        -1.7600001,
+        0.394
+      ]
+    ]
+  },
+  "eld76_steering_arm_R": {
+    "role": "prop",
+    "pivot": [
+      -0.6680000424385071,
+      -1.7110000848770142,
+      0.36500000953674316
+    ],
+    "axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "triangles": 264,
+    "source": "L67 | UPP study",
+    "vertices": 136,
+    "materials": [
+      "eld76_cast_iron"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        -0.729,
+        -1.8900001,
+        0.35
+      ],
+      [
+        -0.671,
+        -1.7600001,
+        0.394
+      ]
+    ]
+  },
+  "eld76_steering_damper": {
+    "role": "prop",
+    "pivot": [
+      0.17800000309944153,
+      -1.9890000820159912,
+      0.24800001084804535
+    ],
+    "axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "triangles": 524,
+    "source": "L67 | UPP study",
+    "vertices": 270,
+    "materials": [
+      "eld76_cast_iron",
+      "eld76_tire",
+      "eld76_satin",
+      "eld76_grille"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        -0.0577984,
+        -2.01,
+        0.2213055
+      ],
+      [
+        0.199,
+        -1.9252713,
+        0.2746946
+      ]
+    ]
+  },
+  "eld76_steering_damper_rod": {
+    "role": "prop",
+    "pivot": [
+      -0.1850000023841858,
+      -1.9300000667572021,
+      0.24800001084804535
+    ],
+    "axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "triangles": 292,
+    "source": "L67 | UPP study",
+    "vertices": 154,
+    "materials": [
+      "eld76_cast_iron",
+      "eld76_tire",
+      "eld76_satin",
+      "eld76_grille",
+      "eld76_chrome"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        -0.206,
+        -1.9745393,
+        0.2223
+      ],
+      [
+        0.0432627,
+        -1.909,
+        0.264
+      ]
+    ]
+  },
+  "eld76_steering_segment_0": {
+    "role": "prop",
+    "pivot": [
+      0.3198244571685791,
+      -1.8748371601104736,
+      0.4400407671928406
+    ],
+    "axis": [
+      0.4879837930202484,
+      0.784624457359314,
+      0.38240858912467957
+    ],
+    "triangles": 552,
+    "source": "L67 | UPP study",
+    "vertices": 288,
+    "materials": [
+      "eld76_satin",
+      "eld76_cast_iron",
+      "eld76_cast_alloy"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        0.3076588,
+        -1.8834777,
+        0.42723
+      ],
+      [
+        0.4688042,
+        -1.6664771,
+        0.561
+      ]
+    ]
+  },
+  "eld76_steering_segment_1": {
+    "role": "prop",
+    "pivot": [
+      0.4410000145435333,
+      -1.6800000667572021,
+      0.5350000262260437
+    ],
+    "axis": [
+      -0.04593055322766304,
+      0.9246553182601929,
+      0.3780251443386078
+    ],
+    "triangles": 552,
+    "source": "L67 | UPP study",
+    "vertices": 288,
+    "materials": [
+      "eld76_satin",
+      "eld76_cast_iron",
+      "eld76_cast_alloy"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        0.3734144,
+        -1.6853132,
+        0.5220538
+      ],
+      [
+        0.4549792,
+        -0.9014771,
+        0.8737536
+      ]
+    ]
+  },
+  "eld76_steering_segment_2": {
+    "role": "prop",
+    "pivot": [
+      0.4030000567436218,
+      -0.9150000214576721,
+      0.8477535843849182
+    ],
+    "axis": [
+      0.0,
+      0.9792459011077881,
+      0.2026757001876831
+    ],
+    "triangles": 184,
+    "source": "L67 | UPP study",
+    "vertices": 96,
+    "materials": [
+      "eld76_satin",
+      "eld76_cast_iron"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        0.3830011,
+        -0.9178373,
+        0.8340449
+      ],
+      [
+        0.422999,
+        -0.4151627,
+        0.964327
+      ]
+    ]
+  },
+  "eld76_steering_shaft": {
+    "role": "prop",
+    "pivot": [
+      0.3060000240802765,
+      -1.967000126838684,
+      0.41700002551078796
+    ],
+    "axis": [
+      0.14400462806224823,
+      0.9600307941436768,
+      0.2400076985359192
+    ],
+    "triangles": 840,
+    "source": "L67 | UPP study",
+    "vertices": 440,
+    "materials": [
+      "eld76_satin",
+      "eld76_tire",
+      "eld76_grille"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        0.2687545,
+        -1.9765569,
+        0.3827201
+      ],
+      [
+        0.3528938,
+        -1.86584,
+        0.4673604
+      ]
+    ]
+  },
+  "eld76_steering_trim": {
+    "role": "prop",
+    "pivot": [
+      0.40300002694129944,
+      -0.39400002360343933,
+      0.9555454254150391
+    ],
+    "axis": [
+      0.0,
+      0.9796273708343506,
+      0.2008236050605774
+    ],
+    "triangles": 1320,
+    "source": "L67 | fitted detail",
+    "vertices": 672,
+    "materials": [
+      "eld76_chrome",
+      "eld76_wood"
+    ],
+    "collection": "03 Interior",
+    "bounds": [
+      [
+        0.2503135,
+        -0.3984427,
+        0.9123541
+      ],
+      [
+        0.5556865,
+        -0.3712487,
+        1.0030094
+      ]
+    ]
+  },
+  "eld76_steeringwheel": {
+    "role": "prop",
+    "pivot": [
+      0.40300002694129944,
+      -0.39400002360343933,
+      0.9555454254150391
+    ],
+    "axis": [
+      0.0,
+      0.9796273708343506,
+      0.2008236050605774
+    ],
+    "triangles": 103162,
+    "source": "44:Torus01 None; 44:Linie02 None; 44:Objekt19 None; 44:Objekt20 None; 44:Objekt21 None; 44:Rechteck06 None; 44:Zylinder19 None",
+    "vertices": 51575,
+    "materials": [
+      "eld76_dashboard",
+      "eld76_wood",
+      "eld76_chrome",
+      "eld76_grille",
+      "eld76_crest"
+    ],
+    "collection": "03 Interior",
+    "bounds": [
+      [
+        0.228559,
+        -0.634115,
+        0.789462
+      ],
+      [
+        0.5768371,
+        -0.3565874,
+        1.1101193
+      ]
+    ]
+  },
+  "eld76_sump_500": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 1620,
+    "source": "L67 | UPP study",
+    "vertices": 890,
+    "materials": [
+      "eld76_cadillac_blue",
+      "eld76_satin",
+      "eld76_grille"
+    ],
+    "collection": "04 Powertrain",
+    "bounds": [
+      [
+        -0.1584077,
+        -2.0190001,
+        0.23336
+      ],
+      [
+        0.0684077,
+        -1.3950001,
+        0.43
+      ]
+    ]
+  },
+  "eld76_swaybar_F": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 116,
+    "source": "L67 mechanical study",
+    "vertices": 60,
+    "materials": [
+      "eld76_mechanical"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        -0.6607806,
+        -2.0495429,
+        0.2363214
+      ],
+      [
+        0.6608956,
+        -1.7926048,
+        0.2779793
+      ]
+    ]
+  },
+  "eld76_swaybar_R": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 116,
+    "source": "L67 mechanical study",
+    "vertices": 60,
+    "materials": [
+      "eld76_mechanical"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        -0.6607806,
+        1.1655117,
+        0.2363214
+      ],
+      [
+        0.6608956,
+        1.4626858,
+        0.2779793
+      ]
+    ]
+  },
+  "eld76_taillight_L": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 4514,
+    "source": "47:Heck [101]; 47:Heck [110, 148, 60, 195]",
+    "vertices": 2261,
+    "materials": [
+      "eld76_chrome",
+      "eld76_tail"
+    ],
+    "collection": "02 Brightwork",
+    "bounds": [
+      [
+        0.2855607,
+        2.5639668,
+        0.3947325
+      ],
+      [
+        0.9268821,
+        2.8451576,
+        0.7580887
+      ]
+    ]
+  },
+  "eld76_taillight_R": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 4514,
+    "source": "47:Heck [100]; 47:Heck [109, 147, 59, 194]",
+    "vertices": 2261,
+    "materials": [
+      "eld76_chrome",
+      "eld76_tail"
+    ],
+    "collection": "02 Brightwork",
+    "bounds": [
+      [
+        -0.9268801,
+        2.563967,
+        0.3947327
+      ],
+      [
+        -0.2855586,
+        2.8451581,
+        0.7581147
+      ]
+    ]
+  },
+  "eld76_tailpipe_lip": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 432,
+    "source": "L67 | fitted detail",
+    "vertices": 216,
+    "materials": [
+      "eld76_satin"
+    ],
+    "collection": "05 Chassis",
+    "bounds": [
+      [
+        -0.5718846,
+        2.6371803,
+        0.2559175
+      ],
+      [
+        -0.5041154,
+        2.7050295,
+        0.3282515
+      ]
+    ]
+  },
+  "eld76_thm425_pan": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 1596,
+    "source": "L67 | UPP study",
+    "vertices": 868,
+    "materials": [
+      "eld76_cast_alloy",
+      "eld76_cadillac_blue",
+      "eld76_satin",
+      "eld76_grille"
+    ],
+    "collection": "04 Powertrain",
+    "bounds": [
+      [
+        0.1023577,
+        -1.5626425,
+        0.172
+      ],
+      [
+        0.4056423,
+        -1.1773577,
+        0.316
+      ]
+    ]
+  },
+  "eld76_tierod_L": {
+    "role": "prop",
+    "pivot": [
+      0.4050000309944153,
+      -1.8260000944137573,
+      0.3270000219345093
+    ],
+    "axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "triangles": 1608,
+    "source": "L67 | UPP study",
+    "vertices": 844,
+    "materials": [
+      "eld76_cast_iron",
+      "eld76_cast_alloy",
+      "eld76_satin",
+      "eld76_grille",
+      "eld76_tire",
+      "eld76_brass"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        0.385,
+        -1.886,
+        0.298
+      ],
+      [
+        0.7220001,
+        -1.8060001,
+        0.38367
+      ]
+    ]
+  },
+  "eld76_tierod_R": {
+    "role": "prop",
+    "pivot": [
+      -0.4050000309944153,
+      -1.8260000944137573,
+      0.3270000219345093
+    ],
+    "axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "triangles": 1608,
+    "source": "L67 | UPP study",
+    "vertices": 844,
+    "materials": [
+      "eld76_cast_iron",
+      "eld76_cast_alloy",
+      "eld76_satin",
+      "eld76_grille",
+      "eld76_tire",
+      "eld76_brass"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        -0.7220001,
+        -1.886,
+        0.298
+      ],
+      [
+        -0.385,
+        -1.8060001,
+        0.38367
+      ]
+    ]
+  },
+  "eld76_tire_lr78_15_FL": {
+    "role": "wheel",
+    "pivot": [
+      0.8090000152587891,
+      -1.7109999656677246,
+      0.36500000953674316
+    ],
+    "axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "triangles": 13964,
+    "source": "47:Ebene042 [0]",
+    "vertices": 6982,
+    "materials": [
+      "eld76_tire",
+      "eld76_whitewall"
+    ],
+    "collection": "07 Wheels",
+    "bounds": [
+      [
+        0.6869534,
+        -2.076,
+        0.0
+      ],
+      [
+        0.9310454,
+        -1.346,
+        0.73
+      ]
+    ]
+  },
+  "eld76_tire_lr78_15_FR": {
+    "role": "wheel",
+    "pivot": [
+      -0.8090000152587891,
+      -1.7109999656677246,
+      0.36500000953674316
+    ],
+    "axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "triangles": 13964,
+    "source": "47:Ebene01 [0]",
+    "vertices": 6982,
+    "materials": [
+      "eld76_tire",
+      "eld76_whitewall"
+    ],
+    "collection": "07 Wheels",
+    "bounds": [
+      [
+        -0.9310564,
+        -2.076,
+        0.0
+      ],
+      [
+        -0.686955,
+        -1.346,
+        0.73
+      ]
+    ]
+  },
+  "eld76_tire_lr78_15_RL": {
+    "role": "wheel",
+    "pivot": [
+      0.8075000047683716,
+      1.496999979019165,
+      0.36500000953674316
+    ],
+    "axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "triangles": 13964,
+    "source": "47:Ebene041 [0]",
+    "vertices": 6982,
+    "materials": [
+      "eld76_tire",
+      "eld76_whitewall"
+    ],
+    "collection": "07 Wheels",
+    "bounds": [
+      [
+        0.6854298,
+        1.132,
+        0.0
+      ],
+      [
+        0.9295546,
+        1.862,
+        0.73
+      ]
+    ]
+  },
+  "eld76_tire_lr78_15_RR": {
+    "role": "wheel",
+    "pivot": [
+      -0.8075000047683716,
+      1.496999979019165,
+      0.36500000953674316
+    ],
+    "axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "triangles": 13964,
+    "source": "47:Ebene040 [0]",
+    "vertices": 6982,
+    "materials": [
+      "eld76_tire",
+      "eld76_whitewall"
+    ],
+    "collection": "07 Wheels",
+    "bounds": [
+      [
+        -0.929553,
+        1.132,
+        0.0
+      ],
+      [
+        -0.6854386,
+        1.862,
+        0.73
+      ]
+    ]
+  },
+  "eld76_top_well_cover": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 4300,
+    "source": "47:Objekt04 None",
+    "vertices": 2152,
+    "materials": [
+      "eld76_leather"
+    ],
+    "collection": "08 Open",
+    "bounds": [
+      [
+        -0.8694742,
+        0.9408849,
+        0.9473763
+      ],
+      [
+        0.8694929,
+        1.766157,
+        1.0407087
+      ]
+    ]
+  },
+  "eld76_top_well_piping": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 4124,
+    "source": "L67 | fitted detail",
+    "vertices": 2094,
+    "materials": [
+      "eld76_welt",
+      "eld76_chrome"
+    ],
+    "collection": "08 Open",
+    "bounds": [
+      [
+        -0.7708389,
+        1.2151375,
+        0.96543
+      ],
+      [
+        0.7708402,
+        1.7547616,
+        1.0337241
+      ]
+    ]
+  },
+  "eld76_torque_converter": {
+    "role": "prop",
+    "pivot": [
+      0.0,
+      -1.1540000438690186,
+      0.5049999952316284
+    ],
+    "axis": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "triangles": 2420,
+    "source": "L67 | UPP study",
+    "vertices": 1230,
+    "materials": [
+      "eld76_cadillac_blue",
+      "eld76_satin",
+      "eld76_cast_iron",
+      "eld76_grille"
+    ],
+    "collection": "04 Powertrain",
+    "bounds": [
+      [
+        -0.156,
+        -1.3838201,
+        0.349
+      ],
+      [
+        0.156,
+        -1.1570001,
+        0.661
+      ]
+    ]
+  },
+  "eld76_torsionbar_L": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 44,
+    "source": "L67 mechanical study",
+    "vertices": 24,
+    "materials": [
+      "eld76_mechanical"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        0.3866475,
+        -1.5560535,
+        0.2346475
+      ],
+      [
+        0.4783527,
+        -0.1839465,
+        0.2910775
+      ]
+    ]
+  },
+  "eld76_torsionbar_R": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 44,
+    "source": "L67 mechanical study",
+    "vertices": 24,
+    "materials": [
+      "eld76_mechanical"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        -0.4783527,
+        -1.5560535,
+        0.2346475
+      ],
+      [
+        -0.3866475,
+        -0.1839465,
+        0.2910775
+      ]
+    ]
+  },
+  "eld76_transaxle": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 4344,
+    "source": "L67 | UPP study",
+    "vertices": 2224,
+    "materials": [
+      "eld76_cast_alloy",
+      "eld76_satin",
+      "eld76_grille"
+    ],
+    "collection": "04 Powertrain",
+    "bounds": [
+      [
+        0.1364909,
+        -1.618,
+        0.2204909
+      ],
+      [
+        0.3935091,
+        -1.1910001,
+        0.4775091
+      ]
+    ]
+  },
+  "eld76_tripod_L": {
+    "role": "prop",
+    "pivot": [
+      0.40300002694129944,
+      -1.7110000848770142,
+      0.36500000953674316
+    ],
+    "axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "triangles": 1016,
+    "source": "L67 | UPP study",
+    "vertices": 540,
+    "materials": [
+      "eld76_cast_alloy",
+      "eld76_satin",
+      "eld76_grille"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        0.364,
+        -1.7644078,
+        0.312
+      ],
+      [
+        0.428,
+        -1.6557157,
+        0.418
+      ]
+    ]
+  },
+  "eld76_tripod_R": {
+    "role": "prop",
+    "pivot": [
+      -0.34800001978874207,
+      -1.7110000848770142,
+      0.36500000953674316
+    ],
+    "axis": [
+      -1.0,
+      -0.0,
+      -0.0
+    ],
+    "triangles": 1016,
+    "source": "L67 | UPP study",
+    "vertices": 540,
+    "materials": [
+      "eld76_cast_alloy",
+      "eld76_satin",
+      "eld76_grille"
+    ],
+    "collection": "06 Running gear",
+    "bounds": [
+      [
+        -0.373,
+        -1.7644078,
+        0.312
+      ],
+      [
+        -0.309,
+        -1.6557157,
+        0.418
+      ]
+    ]
+  },
+  "eld76_trunk_crest": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 2014,
+    "source": "47:Rechteck07 None; 47:Zylinder20 None",
+    "vertices": 1011,
+    "materials": [
+      "eld76_chrome",
+      "eld76_crest"
+    ],
+    "collection": "02 Brightwork",
+    "bounds": [
+      [
+        -0.041242,
+        2.7237399,
+        0.6908343
+      ],
+      [
+        0.0413264,
+        2.7427208,
+        0.7574956
+      ]
+    ]
+  },
+  "eld76_trunk_trim": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 8512,
+    "source": "47:Heck [66]",
+    "vertices": 4258,
+    "materials": [
+      "eld76_carpet"
+    ],
+    "collection": "03 Interior",
+    "bounds": [
+      [
+        -0.8632338,
+        1.2773156,
+        0.4024564
+      ],
+      [
+        0.8632351,
+        2.7393334,
+        0.9887056
+      ]
+    ]
+  },
+  "eld76_trunklid": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 12504,
+    "source": "47:Object None",
+    "vertices": 6254,
+    "materials": [
+      "eld76_main"
+    ],
+    "collection": "01 Body",
+    "bounds": [
+      [
+        -0.8558679,
+        1.8486638,
+        0.5442916
+      ],
+      [
+        0.855868,
+        2.7526164,
+        0.9745464
+      ]
+    ]
+  },
+  "eld76_turnsignal_L": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 1986,
+    "source": "47:Heck [32]",
+    "vertices": 995,
+    "materials": [
+      "eld76_amber"
+    ],
+    "collection": "02 Brightwork",
+    "bounds": [
+      [
+        0.5439425,
+        -2.6079135,
+        0.3243479
+      ],
+      [
+        0.8236927,
+        -2.5881231,
+        0.4013201
+      ]
+    ]
+  },
+  "eld76_turnsignal_R": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 1986,
+    "source": "47:Heck [31]",
+    "vertices": 995,
+    "materials": [
+      "eld76_amber"
+    ],
+    "collection": "02 Brightwork",
+    "bounds": [
+      [
+        -0.8236939,
+        -2.6079135,
+        0.32435
+      ],
+      [
+        -0.5439435,
+        -2.5881228,
+        0.40132
+      ]
+    ]
+  },
+  "eld76_underpan": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 16528,
+    "source": "L67 | fitted detail",
+    "vertices": 8268,
+    "materials": [
+      "eld76_mechanical"
+    ],
+    "collection": "05 Chassis",
+    "bounds": [
+      [
+        -0.7780269,
+        -1.0526724,
+        0.2514388
+      ],
+      [
+        0.7780269,
+        1.1800001,
+        0.3630911
+      ]
+    ]
+  },
+  "eld76_vents": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 8520,
+    "source": "47:Heck [25, 26, 27, 28]; 47:Heck [111, 112, 113, 114, 120, 121, 122, 123, 134, 196, 213, 236]",
+    "vertices": 4178,
+    "materials": [
+      "eld76_black",
+      "eld76_satin",
+      "eld76_chrome"
+    ],
+    "collection": "03 Interior",
+    "bounds": [
+      [
+        -0.7545639,
+        -0.6911908,
+        0.9886708
+      ],
+      [
+        0.7727758,
+        -0.5542221,
+        1.0531559
+      ]
+    ]
+  },
+  "eld76_wheel_15x6jk_FL": {
+    "role": "wheel",
+    "pivot": [
+      0.8090000152587891,
+      -1.7109999656677246,
+      0.36500000953674316
+    ],
+    "axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "triangles": 5232,
+    "source": "47:Ebene042 [1]",
+    "vertices": 2616,
+    "materials": [
+      "eld76_black",
+      "eld76_chrome"
+    ],
+    "collection": "07 Wheels",
+    "bounds": [
+      [
+        0.8605539,
+        -1.9022988,
+        0.1724859
+      ],
+      [
+        0.8861874,
+        -1.5178837,
+        0.5575009
+      ]
+    ]
+  },
+  "eld76_wheel_15x6jk_FR": {
+    "role": "wheel",
+    "pivot": [
+      -0.8090000152587891,
+      -1.7109999656677246,
+      0.36500000953674316
+    ],
+    "axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "triangles": 5232,
+    "source": "47:Ebene01 [1]",
+    "vertices": 2616,
+    "materials": [
+      "eld76_black",
+      "eld76_chrome"
+    ],
+    "collection": "07 Wheels",
+    "bounds": [
+      [
+        -0.88604,
+        -1.9031475,
+        0.1743052
+      ],
+      [
+        -0.8605208,
+        -1.5181532,
+        0.5587138
+      ]
+    ]
+  },
+  "eld76_wheel_15x6jk_RL": {
+    "role": "wheel",
+    "pivot": [
+      0.8075000047683716,
+      1.496999979019165,
+      0.36500000953674316
+    ],
+    "axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "triangles": 5232,
+    "source": "47:Ebene041 [1]",
+    "vertices": 2616,
+    "materials": [
+      "eld76_black",
+      "eld76_chrome"
+    ],
+    "collection": "07 Wheels",
+    "bounds": [
+      [
+        0.8591498,
+        1.303571,
+        0.1733046
+      ],
+      [
+        0.8847833,
+        1.6880008,
+        0.5577668
+      ]
+    ]
+  },
+  "eld76_wheel_15x6jk_RR": {
+    "role": "wheel",
+    "pivot": [
+      -0.8075000047683716,
+      1.496999979019165,
+      0.36500000953674316
+    ],
+    "axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "triangles": 5232,
+    "source": "47:Ebene040 [1]",
+    "vertices": 2616,
+    "materials": [
+      "eld76_black",
+      "eld76_chrome"
+    ],
+    "collection": "07 Wheels",
+    "bounds": [
+      [
+        -0.8846323,
+        1.3037763,
+        0.1743512
+      ],
+      [
+        -0.8591141,
+        1.6887472,
+        0.5587672
+      ]
+    ]
+  },
+  "eld76_wheel_reveal_FL": {
+    "role": "wheel",
+    "pivot": [
+      0.8090000152587891,
+      -1.7109999656677246,
+      0.36500000953674316
+    ],
+    "axis": [
+      1,
+      0,
+      0
+    ],
+    "triangles": 7680,
+    "source": "L67 | fitted detail",
+    "vertices": 3840,
+    "materials": [
+      "eld76_black",
+      "eld76_chrome"
+    ],
+    "collection": "07 Wheels",
+    "bounds": [
+      [
+        0.8570001,
+        -1.9150001,
+        0.161
+      ],
+      [
+        0.891,
+        -1.5070001,
+        0.569
+      ]
+    ]
+  },
+  "eld76_wheel_reveal_FR": {
+    "role": "wheel",
+    "pivot": [
+      -0.8090000152587891,
+      -1.7109999656677246,
+      0.36500000953674316
+    ],
+    "axis": [
+      1,
+      0,
+      0
+    ],
+    "triangles": 7680,
+    "source": "L67 | fitted detail",
+    "vertices": 3840,
+    "materials": [
+      "eld76_black",
+      "eld76_chrome"
+    ],
+    "collection": "07 Wheels",
+    "bounds": [
+      [
+        -0.891,
+        -1.9150001,
+        0.161
+      ],
+      [
+        -0.8570001,
+        -1.5070001,
+        0.569
+      ]
+    ]
+  },
+  "eld76_wheel_reveal_RL": {
+    "role": "wheel",
+    "pivot": [
+      0.8075000047683716,
+      1.496999979019165,
+      0.36500000953674316
+    ],
+    "axis": [
+      1,
+      0,
+      0
+    ],
+    "triangles": 7680,
+    "source": "L67 | fitted detail",
+    "vertices": 3840,
+    "materials": [
+      "eld76_black",
+      "eld76_chrome"
+    ],
+    "collection": "07 Wheels",
+    "bounds": [
+      [
+        0.8555,
+        1.2930001,
+        0.161
+      ],
+      [
+        0.8895,
+        1.7010001,
+        0.569
+      ]
+    ]
+  },
+  "eld76_wheel_reveal_RR": {
+    "role": "wheel",
+    "pivot": [
+      -0.8075000047683716,
+      1.496999979019165,
+      0.36500000953674316
+    ],
+    "axis": [
+      1,
+      0,
+      0
+    ],
+    "triangles": 7680,
+    "source": "L67 | fitted detail",
+    "vertices": 3840,
+    "materials": [
+      "eld76_black",
+      "eld76_chrome"
+    ],
+    "collection": "07 Wheels",
+    "bounds": [
+      [
+        -0.8895,
+        1.2930001,
+        0.161
+      ],
+      [
+        -0.8555,
+        1.7010001,
+        0.569
+      ]
+    ]
+  },
+  "eld76_wheelhouse_FL": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 2850,
+    "source": "47:Heck [40]",
+    "vertices": 1427,
+    "materials": [
+      "eld76_mechanical"
+    ],
+    "collection": "01 Body",
+    "bounds": [
+      [
+        0.5426997,
+        -2.2683091,
+        0.2534189
+      ],
+      [
+        0.996555,
+        -1.1544112,
+        0.8998032
+      ]
+    ]
+  },
+  "eld76_wheelhouse_FR": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 2850,
+    "source": "47:Heck [39]",
+    "vertices": 1427,
+    "materials": [
+      "eld76_mechanical"
+    ],
+    "collection": "01 Body",
+    "bounds": [
+      [
+        -0.9963623,
+        -2.2683134,
+        0.2534294
+      ],
+      [
+        -0.5427287,
+        -1.1545262,
+        0.8998082
+      ]
+    ]
+  },
+  "eld76_wheelhouse_RL": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 2200,
+    "source": "47:Heck [119]",
+    "vertices": 1102,
+    "materials": [
+      "eld76_mechanical"
+    ],
+    "collection": "01 Body",
+    "bounds": [
+      [
+        0.6815186,
+        0.9442674,
+        0.2548231
+      ],
+      [
+        1.0065076,
+        2.0640445,
+        0.8589296
+      ]
+    ]
+  },
+  "eld76_wheelhouse_RR": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 2200,
+    "source": "47:Heck [118]",
+    "vertices": 1102,
+    "materials": [
+      "eld76_mechanical"
+    ],
+    "collection": "01 Body",
+    "bounds": [
+      [
+        -1.0065062,
+        0.9442679,
+        0.2548231
+      ],
+      [
+        -0.6815171,
+        2.064045,
+        0.8589296
+      ]
+    ]
+  },
+  "eld76_window_binding_L": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 756,
+    "source": "L67 | fitted detail",
+    "vertices": 384,
+    "materials": [
+      "eld76_chrome",
+      "eld76_vinyl"
+    ],
+    "collection": "09 Closed",
+    "bounds": [
+      [
+        0.670174,
+        -0.6794902,
+        0.9673465
+      ],
+      [
+        0.9031506,
+        1.0825328,
+        1.3642796
+      ]
+    ]
+  },
+  "eld76_window_binding_R": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 756,
+    "source": "L67 | fitted detail",
+    "vertices": 384,
+    "materials": [
+      "eld76_chrome",
+      "eld76_vinyl"
+    ],
+    "collection": "09 Closed",
+    "bounds": [
+      [
+        -0.9031273,
+        -0.679619,
+        0.9673465
+      ],
+      [
+        -0.6703303,
+        1.0825315,
+        1.3642812
+      ]
+    ]
+  },
+  "eld76_windscreen_frame": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 6024,
+    "source": "47:Heck [67]; 47:Heck [29]",
+    "vertices": 3012,
+    "materials": [
+      "eld76_chrome",
+      "eld76_main",
+      "eld76_black"
+    ],
+    "collection": "01 Body",
+    "bounds": [
+      [
+        -0.913256,
+        -1.0568049,
+        0.9773914
+      ],
+      [
+        0.9132562,
+        -0.2682325,
+        1.3943946
+      ]
+    ]
+  },
+  "eld76_windshield": {
+    "role": "flexbody",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "axis": [],
+    "triangles": 2464,
+    "source": "47:Heck [82]",
+    "vertices": 1234,
+    "materials": [
+      "eld76_glass"
+    ],
+    "collection": "02 Brightwork",
+    "bounds": [
+      [
+        -0.8550888,
+        -0.9445009,
+        1.0250616
+      ],
+      [
+        0.8550888,
+        -0.3192343,
+        1.3891912
+      ]
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+#!/bin/bash
+set -eu
+cd "$(dirname "$0")"
+uv run -q --with numpy --with pillow python -I build.py "$@"
+dst=/home/alex/eld76_build_upBEuy/physik/testprofile
+rsync -a testprofil/ probe.lua quick.lua flex.lua wheel.lua stockdump.lua topspeed.lua loose.lua turn.lua foldtest.lua rough.lua accel.lua slide.lua trimcheck.lua ramp.lua hill.lua lockstart.lua nobara:"$dst/current/"
+PROBE=probe.lua; [ -n "${QUICK:-}" ] && PROBE=quick.lua
+[ -n "${TRIM:-}" ] && PROBE=trimcheck.lua
+[ -n "${RAMP:-}" ] && PROBE=ramp.lua
+[ -n "${HILL:-}" ] && PROBE=hill.lua
+[ -n "${LOCK:-}" ] && PROBE=lockstart.lua
+[ -n "${FLEX:-}" ] && PROBE=flex.lua
+[ -n "${WHEEL:-}" ] && PROBE=wheel.lua
+[ -n "${TOP:-}" ] && PROBE=topspeed.lua
+[ -n "${LOOSE:-}" ] && PROBE=loose.lua
+[ -n "${FOLD:-}" ] && PROBE=foldtest.lua
+[ -n "${ACCEL:-}" ] && PROBE=accel.lua
+if [ -n "${SLIDE:-}" ]; then
+    PROBE=slide.lua
+    if [ "$SLIDE" = stock ]; then ssh nobara "touch $dst/current/stockslide.flag"
+    else ssh nobara "rm -f $dst/current/stockslide.flag"; fi
+fi
+if [ -n "${ROUGH:-}" ]; then
+    PROBE=rough.lua
+    if [ "$ROUGH" = stock ]; then ssh nobara "touch $dst/current/stockrough.flag"
+    else ssh nobara "rm -f $dst/current/stockrough.flag"; fi
+fi
+if [ -n "${TURN:-}" ]; then
+    PROBE=turn.lua
+    if [ "$TURN" = stock ]; then ssh nobara "touch $dst/current/stockturn.flag"
+    else ssh nobara "rm -f $dst/current/stockturn.flag"; fi
+fi
+ssh nobara "cd ~/.local/share/Steam/steamapps/common/BeamNG.drive/BinLinux && ./console.x64 -userpath $dst file $PROBE" >probe.log 2>&1 || { tail -40 probe.log; exit 1; }
+tail -35 probe.log
+grep -q 'L67 FINISHED' probe.log
+if grep -E 'FATAL|(^|\|)E\||instability|stack traceback' probe.log; then exit 1; fi
+if [ "$PROBE" = foldtest.lua ]; then
+    uv run -q --with numpy python foldcheck.py
+fi
+if [ "$PROBE" = rough.lua ]; then
+    test "$(grep -c '^ROAD bump 0.000..0.080' probe.log)" -ge 2
+    test "$(grep -c '^SHELL eld76_cadillac .* broken=0$' probe.log)" = 5
+    test "$(grep -Ec '^ROUGH eld76_cadillac .* (drop=[^ ]+|bump=50) broken=- groups=- ' probe.log)" = 4
+fi
+if [ "$PROBE" = ramp.lua ]; then
+    awk '/^RAMP top / {n++;split($3,y,"=");split($7,f,"=");split($8,r,"=");split($9,a,"=")
+         if (y[2]+0 > -4.5 || f[2]+0<45 || r[2]+0<55 || a[2]+0<35 || a[2]+0>50 || $NF!="broken=0") bad=1}
+         END {exit (n!=1 || bad)}' probe.log
+fi
+if [ "$PROBE" = turn.lua ]; then
+    expected=4
+    [ "$TURN" = stock ] && expected=16
+    [ "$(grep -c '^TURN .* br=0$' probe.log)" = "$expected" ]
+fi
+if [ "$PROBE" = wheel.lua ]; then
+    grep -q '^WHEEL fastout4 ' probe.log
+    if grep -E '^WHEEL .*broken=[1-9]' probe.log; then exit 1; fi
+fi
+if [ "$PROBE" = loose.lua ]; then
+    awk '/^LOOSE .*4\.5s / {n++; split($5,m,"="); split($6,w,"=")
+         if (w[2]+0 < -100 || ($3=="kick0" && (m[2]+0 < -55 || m[2]+0 > -5))) bad=1}
+         END {exit (n!=4 || bad)}' probe.log
+fi
+if [ "$PROBE" = flex.lua ]; then
+    grep -q '^FLEX after ' probe.log
+    if grep -E '^FLEX .*broken=[1-9]' probe.log; then exit 1; fi
+fi
+if [ "$PROBE" = probe.lua ]; then
+    grep -q '^HEALTH landing ' probe.log
+    grep -q '^LIGHT low 1' probe.log
+    grep -q '^LIGHT high 1' probe.log
+    [ "$(grep -c '^BLINK ' probe.log)" = 6 ]
+    awk '/^RIG / {rig=$2; cases++}
+         /^CRACKED/ && rig=="parking" && NF>1 {bad=1}
+         /^CRACKED/ && rig=="urban" && /headlight|screenCrack|Crack/ {bad=1}
+         /^CRACKED/ && rig=="offset" && (!/headlight_L_break/ || !/signal_L_break/ || /headlight_R_break|signal_R_break/) {bad=1}
+         /^IMPACT/ && rig=="parking" && /broken=[1-9]/ {bad=1}
+         /^DETACH bumperF/ {checked++}
+         END {exit (bad || cases!=5 || checked!=5)}' probe.log
+    if grep -E '^EARLY_DAMAGE|^HEALTH .*(broken|plastic)=[1-9]|^STEER .*broken=[1-9]' probe.log; then exit 1; fi
+    awk '/^BRAKE idle60 / {n++; split($NF,t,"="); if (t[2]+0>45) bad=1}
+         END {exit (n!=4 || bad)}' probe.log
+    if [[ " $* " != *" --noself "* ]]; then
+        awk '/^RELEASE hood / {n=$3}
+             /^CONTACT hood latched / {start=$4}
+             /^CONTACT hood free / {endZ=$4}
+             END {exit !(n>0 && endZ>start-0.08 && endZ<start-0.005)}' probe.log
+    fi
+fi

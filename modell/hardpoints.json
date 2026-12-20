@@ -1,0 +1,329 @@
+{
+  "units": "mm",
+  "axes": [
+    "driver",
+    "rear",
+    "up"
+  ],
+  "status": "estimated packaging, not factory hardpoints",
+  "points": {
+    "turbine": [
+      0,
+      -1154,
+      505
+    ],
+    "input425": [
+      265,
+      -1154,
+      349
+    ],
+    "differential": [
+      222,
+      -1711,
+      365
+    ],
+    "tripod_L": [
+      403,
+      -1711,
+      365
+    ],
+    "cv_L": [
+      668,
+      -1711,
+      365
+    ],
+    "tripod_R": [
+      -348,
+      -1711,
+      365
+    ],
+    "cv_R": [
+      -668,
+      -1711,
+      365
+    ],
+    "steering_input": [
+      306,
+      -1967,
+      417
+    ],
+    "shaft_coupler": [
+      319.8244323730469,
+      -1874.8370361328125,
+      440.0407409667969
+    ],
+    "shaft_lower": [
+      441,
+      -1680,
+      535
+    ],
+    "shaft_upper": [
+      403.0000305175781,
+      -915.0,
+      847.7535400390625
+    ],
+    "shaft_hub": [
+      403.0000305175781,
+      -418.0,
+      950.6182250976562
+    ],
+    "sector_L": [
+      265,
+      -2060,
+      317
+    ],
+    "drag_L": [
+      265,
+      -1905,
+      317
+    ],
+    "tie_in_L": [
+      405,
+      -1826,
+      327
+    ],
+    "tie_out_L": [
+      702,
+      -1866,
+      327
+    ],
+    "upper_ball_L": [
+      668,
+      -1711,
+      486
+    ],
+    "upper_fore_L": [
+      465,
+      -1901,
+      504
+    ],
+    "upper_aft_L": [
+      465,
+      -1521,
+      504
+    ],
+    "lower_ball_L": [
+      668,
+      -1711,
+      238
+    ],
+    "lower_fore_L": [
+      365,
+      -1901,
+      256
+    ],
+    "lower_aft_L": [
+      460,
+      -1521,
+      256
+    ],
+    "sector_R": [
+      -265,
+      -2060,
+      317
+    ],
+    "drag_R": [
+      -265,
+      -1905,
+      317
+    ],
+    "tie_in_R": [
+      -405,
+      -1826,
+      327
+    ],
+    "tie_out_R": [
+      -702,
+      -1866,
+      327
+    ],
+    "upper_ball_R": [
+      -668,
+      -1711,
+      486
+    ],
+    "upper_fore_R": [
+      -465,
+      -1901,
+      504
+    ],
+    "upper_aft_R": [
+      -465,
+      -1521,
+      504
+    ],
+    "lower_ball_R": [
+      -668,
+      -1711,
+      238
+    ],
+    "lower_fore_R": [
+      -365,
+      -1901,
+      256
+    ],
+    "lower_aft_R": [
+      -460,
+      -1521,
+      256
+    ],
+    "damper_moving": [
+      -185,
+      -1930,
+      248
+    ],
+    "damper_fixed": [
+      178,
+      -1989,
+      248
+    ],
+    "front_damper_low_L": [
+      582,
+      -1601,
+      254
+    ],
+    "front_damper_high_L": [
+      502,
+      -1577,
+      701
+    ],
+    "torsion_front_L": [
+      460,
+      -1556,
+      253
+    ],
+    "torsion_rear_L": [
+      405,
+      -184,
+      272.7
+    ],
+    "rear_upper_axle_L": [
+      397,
+      1497,
+      426
+    ],
+    "rear_upper_frame_L": [
+      187,
+      797,
+      362.7
+    ],
+    "rear_lower_axle_L": [
+      597,
+      1497,
+      308
+    ],
+    "rear_lower_frame_L": [
+      621,
+      797,
+      263.4
+    ],
+    "rear_spring_low_L": [
+      462,
+      1497,
+      411
+    ],
+    "rear_spring_high_L": [
+      462,
+      1497,
+      709.0
+    ],
+    "rear_damper_low_L": [
+      617,
+      1579,
+      304
+    ],
+    "rear_damper_high_L": [
+      382,
+      1678,
+      730.0
+    ],
+    "front_damper_low_R": [
+      -582,
+      -1601,
+      254
+    ],
+    "front_damper_high_R": [
+      -502,
+      -1577,
+      701
+    ],
+    "torsion_front_R": [
+      -460,
+      -1556,
+      253
+    ],
+    "torsion_rear_R": [
+      -405,
+      -184,
+      272.7
+    ],
+    "rear_upper_axle_R": [
+      -397,
+      1497,
+      426
+    ],
+    "rear_upper_frame_R": [
+      -187,
+      797,
+      362.7
+    ],
+    "rear_lower_axle_R": [
+      -597,
+      1497,
+      308
+    ],
+    "rear_lower_frame_R": [
+      -621,
+      797,
+      263.4
+    ],
+    "rear_spring_low_R": [
+      -462,
+      1497,
+      411
+    ],
+    "rear_spring_high_R": [
+      -462,
+      1497,
+      709.0
+    ],
+    "rear_damper_low_R": [
+      -617,
+      1579,
+      304
+    ],
+    "rear_damper_high_R": [
+      -382,
+      1678,
+      730.0
+    ]
+  },
+  "references": [
+    "GM 7-115",
+    "GM 3-71",
+    "GM 9-101",
+    "GM 3-40",
+    "underbody photos 01, 12"
+  ],
+  "drive": [
+    "converter",
+    "chain",
+    "THM425",
+    "final_drive",
+    "open_diff",
+    "tripod",
+    "shaft",
+    "outer_cv",
+    "front_hub"
+  ],
+  "forward": [
+    2.48,
+    1.48,
+    1.0
+  ],
+  "final_ratio": 2.73,
+  "steering_ratio": [
+    20,
+    16
+  ]
+}

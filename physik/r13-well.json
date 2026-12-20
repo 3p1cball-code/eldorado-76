@@ -1,0 +1,6 @@
+[
+ {"name":"r13_ablage","cam":[0.0,0.85,1.30],"target":[0,1.45,0.97],"lens":28,"trim":"242"},
+ {"name":"r13_kasten_offen","cam":[0.0,0.85,1.55],"target":[0,1.5,0.9],"lens":24,"roof":0.5,"trim":"072"},
+ {"name":"r13_kasten_95","cam":[1.2,1.0,1.45],"target":[0,1.55,0.92],"lens":28,"roof":0.95,"trim":"072"},
+ {"name":"r13_kasten_seite","cam":[1.4,1.55,1.05],"target":[0,1.55,0.90],"lens":30,"roof":0.9,"trim":"072"}
+]

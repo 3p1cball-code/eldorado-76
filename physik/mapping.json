@@ -1,0 +1,767 @@
+{
+  "flexbodies": {
+    "frame": [
+      "rail"
+    ],
+    "underpan": [
+      "cabin"
+    ],
+    "r13well": [
+      "cabin"
+    ],
+    "hinge_pillar_L": [
+      "cabin"
+    ],
+    "hinge_pillar_R": [
+      "cabin"
+    ],
+    "body": [
+      "cabin"
+    ],
+    "interior": [
+      "cabin"
+    ],
+    "rocker_bead_L": [
+      "cabin"
+    ],
+    "rocker_bead_R": [
+      "cabin"
+    ],
+    "trunk_trim": [
+      "cabin"
+    ],
+    "script_L": [
+      "cabin"
+    ],
+    "script_R": [
+      "cabin"
+    ],
+    "quarter_RL": [
+      "cabin"
+    ],
+    "quarter_RR": [
+      "cabin"
+    ],
+    "rear_panel": [
+      "cabin"
+    ],
+    "fuel_door": [
+      "cabin"
+    ],
+    "taillight_L": [
+      "cabin"
+    ],
+    "taillight_R": [
+      "cabin"
+    ],
+    "wheelhouse_RL": [
+      "cabin"
+    ],
+    "wheelhouse_RR": [
+      "cabin"
+    ],
+    "carrier_R": [
+      "engine"
+    ],
+    "extension_R": [
+      "engine"
+    ],
+    "column": [
+      "columnSupport",
+      "cabin"
+    ],
+    "column_case": [
+      "columnSupport",
+      "cabin"
+    ],
+    "shift_lever": [
+      "columnSupport",
+      "cabin"
+    ],
+    "steering_segment_2": [
+      "columnSupport",
+      "cabin"
+    ],
+    "gauges": [
+      "cabin"
+    ],
+    "instrument_bezel": [
+      "cabin"
+    ],
+    "dashboard": [
+      "cabin"
+    ],
+    "column_seal": [
+      "cabin"
+    ],
+    "radio": [
+      "cabin"
+    ],
+    "vents": [
+      "cabin"
+    ],
+    "pedal_brake": [
+      "cabin"
+    ],
+    "pedal_gas": [
+      "cabin"
+    ],
+    "pedal_parking": [
+      "cabin"
+    ],
+    "scuttle_wipers": [
+      "cabin"
+    ],
+    "windscreen_frame": [
+      "cabin"
+    ],
+    "mirror_center": [
+      "cabin"
+    ],
+    "carpet_mat_L": [
+      "cabin"
+    ],
+    "carpet_mat_R": [
+      "cabin"
+    ],
+    "seat_F": [
+      "seatF"
+    ],
+    "seat_FL": [
+      "seatF"
+    ],
+    "seat_FR": [
+      "seatF"
+    ],
+    "seat_R": [
+      "seatR"
+    ],
+    "core_support": [
+      "apron",
+      "cabin"
+    ],
+    "radiator": [
+      "apron",
+      "cabin"
+    ],
+    "bay_liners": [
+      "apron",
+      "cabin"
+    ],
+    "enginebay": [
+      "apron",
+      "cabin"
+    ],
+    "plate_surround": [
+      "bumperF"
+    ],
+    "plate_surround_rear": [
+      "cabin"
+    ],
+    "fueltank": [
+      "cabin"
+    ],
+    "spare": [
+      "cabin"
+    ],
+    "exhaust": [
+      "rail"
+    ],
+    "tailpipe_lip": [
+      "rail"
+    ],
+    "swaybar_F": [
+      "rail"
+    ],
+    "swaybar_R": [
+      "rail"
+    ],
+    "stabilizer_bracket": [
+      "rail"
+    ],
+    "pitman_arm": [
+      "rail"
+    ],
+    "idler_arm": [
+      "rail"
+    ],
+    "idler_bracket": [
+      "rail"
+    ],
+    "drag_link": [
+      "rail"
+    ],
+    "saginaw_gear": [
+      "rail"
+    ],
+    "steering_segment_0": [
+      "rail"
+    ],
+    "steering_segment_1": [
+      "rail"
+    ],
+    "steering_damper": [
+      "rail"
+    ],
+    "steering_damper_rod": [
+      "rail"
+    ],
+    "steering_shaft": [
+      "rail"
+    ],
+    "torsionbar_L": [
+      "rail"
+    ],
+    "torsionbar_R": [
+      "rail"
+    ],
+    "engine_500": [
+      "engine"
+    ],
+    "sump_500": [
+      "engine"
+    ],
+    "starter_500": [
+      "engine"
+    ],
+    "ps_reservoir": [
+      "engine"
+    ],
+    "ps_plumbing": [
+      "engine"
+    ],
+    "accessories": [
+      "engine"
+    ],
+    "aircleaner": [
+      "engine"
+    ],
+    "fan": [
+      "engine"
+    ],
+    "bellhousing": [
+      "engine"
+    ],
+    "final_drive": [
+      "engine"
+    ],
+    "thm425_pan": [
+      "engine"
+    ],
+    "transaxle": [
+      "engine"
+    ],
+    "chain_cover": [
+      "engine"
+    ],
+    "torque_converter": [
+      "engine"
+    ],
+    "morse_chain": [
+      "engine"
+    ],
+    "sprocket_drive": [
+      "engine"
+    ],
+    "sprocket_driven": [
+      "engine"
+    ],
+    "tripod_L": [
+      "engine"
+    ],
+    "tripod_R": [
+      "engine"
+    ],
+    "downpipe_L": [
+      "engine"
+    ],
+    "controlarm_F_upper_L": [
+      "railMount",
+      "uprightFL"
+    ],
+    "controlarm_F_lower_L": [
+      "railMount",
+      "uprightFL"
+    ],
+    "tire_lr78_15_FL": [
+      "tyreFL",
+      "rimFL"
+    ],
+    "wheel_15x6jk_FL": [
+      "rimFL"
+    ],
+    "wheel_reveal_FL": [
+      "rimFL"
+    ],
+    "rim_barrel_FL": [
+      "rimFL"
+    ],
+    "hubcap_FL": [
+      "rimFL"
+    ],
+    "rotor_FL": [
+      "rimFL"
+    ],
+    "knuckle_FL": [
+      "hubFL",
+      "uprightFL"
+    ],
+    "caliper_FL": [
+      "hubFL",
+      "uprightFL"
+    ],
+    "steering_arm_L": [
+      "uprightFL",
+      "hubFL"
+    ],
+    "cv_outer_L": [
+      "uprightFL",
+      "hubFL"
+    ],
+    "boot_outer_L": [
+      "uprightFL",
+      "hubFL"
+    ],
+    "damper_FL": [
+      "railMount",
+      "uprightFL"
+    ],
+    "damper_rod_FL": [
+      "railMount",
+      "uprightFL"
+    ],
+    "endlink_FL": [
+      "railMount",
+      "uprightFL"
+    ],
+    "tierod_L": [
+      "railMount",
+      "uprightFL"
+    ],
+    "halfshaft_L": [
+      "engine",
+      "uprightFL"
+    ],
+    "boot_inner_L": [
+      "engine",
+      "uprightFL"
+    ],
+    "link_R_upper_L": [
+      "axle",
+      "railMount"
+    ],
+    "link_R_lower_L": [
+      "axle",
+      "railMount"
+    ],
+    "tire_lr78_15_RL": [
+      "tyreRL",
+      "rimRL"
+    ],
+    "wheel_15x6jk_RL": [
+      "rimRL"
+    ],
+    "wheel_reveal_RL": [
+      "rimRL"
+    ],
+    "rim_barrel_RL": [
+      "rimRL"
+    ],
+    "hubcap_RL": [
+      "rimRL"
+    ],
+    "rotor_RL": [
+      "rimRL"
+    ],
+    "knuckle_RL": [
+      "hubRL",
+      "axle"
+    ],
+    "caliper_RL": [
+      "hubRL",
+      "axle"
+    ],
+    "damper_RL": [
+      "axle",
+      "railMount"
+    ],
+    "damper_rod_RL": [
+      "axle",
+      "railMount"
+    ],
+    "spring_R_L": [
+      "axle",
+      "railMount"
+    ],
+    "endlink_RL": [
+      "axle",
+      "railMount"
+    ],
+    "controlarm_F_upper_R": [
+      "railMount",
+      "uprightFR"
+    ],
+    "controlarm_F_lower_R": [
+      "railMount",
+      "uprightFR"
+    ],
+    "tire_lr78_15_FR": [
+      "tyreFR",
+      "rimFR"
+    ],
+    "wheel_15x6jk_FR": [
+      "rimFR"
+    ],
+    "wheel_reveal_FR": [
+      "rimFR"
+    ],
+    "rim_barrel_FR": [
+      "rimFR"
+    ],
+    "hubcap_FR": [
+      "rimFR"
+    ],
+    "rotor_FR": [
+      "rimFR"
+    ],
+    "knuckle_FR": [
+      "hubFR",
+      "uprightFR"
+    ],
+    "caliper_FR": [
+      "hubFR",
+      "uprightFR"
+    ],
+    "steering_arm_R": [
+      "uprightFR",
+      "hubFR"
+    ],
+    "cv_outer_R": [
+      "uprightFR",
+      "hubFR"
+    ],
+    "boot_outer_R": [
+      "uprightFR",
+      "hubFR"
+    ],
+    "damper_FR": [
+      "railMount",
+      "uprightFR"
+    ],
+    "damper_rod_FR": [
+      "railMount",
+      "uprightFR"
+    ],
+    "endlink_FR": [
+      "railMount",
+      "uprightFR"
+    ],
+    "tierod_R": [
+      "railMount",
+      "uprightFR"
+    ],
+    "halfshaft_R": [
+      "engine",
+      "uprightFR"
+    ],
+    "boot_inner_R": [
+      "engine",
+      "uprightFR"
+    ],
+    "link_R_upper_R": [
+      "axle",
+      "railMount"
+    ],
+    "link_R_lower_R": [
+      "axle",
+      "railMount"
+    ],
+    "tire_lr78_15_RR": [
+      "tyreRR",
+      "rimRR"
+    ],
+    "wheel_15x6jk_RR": [
+      "rimRR"
+    ],
+    "wheel_reveal_RR": [
+      "rimRR"
+    ],
+    "rim_barrel_RR": [
+      "rimRR"
+    ],
+    "hubcap_RR": [
+      "rimRR"
+    ],
+    "rotor_RR": [
+      "rimRR"
+    ],
+    "knuckle_RR": [
+      "hubRR",
+      "axle"
+    ],
+    "caliper_RR": [
+      "hubRR",
+      "axle"
+    ],
+    "damper_RR": [
+      "axle",
+      "railMount"
+    ],
+    "damper_rod_RR": [
+      "axle",
+      "railMount"
+    ],
+    "spring_R_R": [
+      "axle",
+      "railMount"
+    ],
+    "endlink_RR": [
+      "axle",
+      "railMount"
+    ],
+    "rearaxle": [
+      "axle"
+    ],
+    "door_bright_L": [
+      "doorL"
+    ],
+    "quarter_binding_L": [
+      "quarterWindowL"
+    ],
+    "window_binding_L": [
+      "windowL"
+    ],
+    "door_bright_R": [
+      "doorR"
+    ],
+    "quarter_binding_R": [
+      "quarterWindowR"
+    ],
+    "window_binding_R": [
+      "windowR"
+    ],
+    "bumper_F": [
+      "bumperF"
+    ],
+    "plate_F": [
+      "bumperF"
+    ],
+    "bumper_R": [
+      "bumperR"
+    ],
+    "grille": [
+      "nose"
+    ],
+    "fender_FL": [
+      "wingL"
+    ],
+    "corner_L": [
+      "wingL"
+    ],
+    "sidemarker_L": [
+      "wingL"
+    ],
+    "wheelhouse_FL": [
+      "apron"
+    ],
+    "headlight_L": [
+      "nose"
+    ],
+    "headlight_glass_L": [
+      "nose"
+    ],
+    "lamp_seals_L": [
+      "nose"
+    ],
+    "turnsignal_L": [
+      "bumperF"
+    ],
+    "parking_L": [
+      "bumperF"
+    ],
+    "parking_optics_L": [
+      "wingL"
+    ],
+    "fender_FR": [
+      "wingR"
+    ],
+    "corner_R": [
+      "wingR"
+    ],
+    "sidemarker_R": [
+      "wingR"
+    ],
+    "wheelhouse_FR": [
+      "apron"
+    ],
+    "headlight_R": [
+      "nose"
+    ],
+    "headlight_glass_R": [
+      "nose"
+    ],
+    "lamp_seals_R": [
+      "nose"
+    ],
+    "turnsignal_R": [
+      "bumperF"
+    ],
+    "parking_R": [
+      "bumperF"
+    ],
+    "parking_optics_R": [
+      "wingR"
+    ],
+    "hood": [
+      "hood"
+    ],
+    "hood_spear": [
+      "hood"
+    ],
+    "emblem_hood": [
+      "hood"
+    ],
+    "trunklid": [
+      "lid"
+    ],
+    "trunk_crest": [
+      "lid"
+    ],
+    "windshield": [
+      "screen"
+    ],
+    "windshield_int": [
+      "screen"
+    ],
+    "door_L": [
+      "doorL"
+    ],
+    "door_reveal_L": [
+      "doorL"
+    ],
+    "mirror_L": [
+      "doorL"
+    ],
+    "door_inlay_L": [
+      "doorL"
+    ],
+    "door_jamb_L": [
+      "doorL"
+    ],
+    "door_glass_L": [
+      "windowL"
+    ],
+    "door_glass_L_int": [
+      "windowL"
+    ],
+    "quarter_glass_L": [
+      "quarterWindowL"
+    ],
+    "quarter_glass_L_int": [
+      "quarterWindowL"
+    ],
+    "door_R": [
+      "doorR"
+    ],
+    "door_reveal_R": [
+      "doorR"
+    ],
+    "mirror_R": [
+      "doorR"
+    ],
+    "door_inlay_R": [
+      "doorR"
+    ],
+    "door_jamb_R": [
+      "doorR"
+    ],
+    "door_glass_R": [
+      "windowR"
+    ],
+    "door_glass_R_int": [
+      "windowR"
+    ],
+    "quarter_glass_R": [
+      "quarterWindowR"
+    ],
+    "quarter_glass_R_int": [
+      "quarterWindowR"
+    ],
+    "gusset_0": [
+      "roof0"
+    ],
+    "convertible_top": [
+      "roof0"
+    ],
+    "roof_binding": [
+      "roof0"
+    ],
+    "gusset_1": [
+      "roof1"
+    ],
+    "convertible_top_1": [
+      "roof1"
+    ],
+    "roof_binding_1": [
+      "roof1"
+    ],
+    "gusset_2": [
+      "roof2"
+    ],
+    "convertible_top_2": [
+      "roof2"
+    ],
+    "roof_binding_2": [
+      "roof2"
+    ],
+    "gusset_3": [
+      "roof3"
+    ],
+    "convertible_top_3": [
+      "roof3"
+    ],
+    "roof_binding_3": [
+      "roof3"
+    ],
+    "backlight": [
+      "roof3"
+    ],
+    "backlight_int": [
+      "roof3"
+    ],
+    "top_well_cover": [
+      "cabin"
+    ],
+    "top_well_piping": [
+      "cabin"
+    ],
+    "headlight_inner_L": [
+      "nose"
+    ],
+    "headlight_glass_inner_L": [
+      "nose"
+    ],
+    "headlight_inner_R": [
+      "nose"
+    ],
+    "headlight_glass_inner_R": [
+      "nose"
+    ],
+    "steeringwheel": [
+      "prop"
+    ],
+    "steering_trim": [
+      "prop"
+    ],
+    "r13needle": [
+      "prop"
+    ]
+  },
+  "omitted": {
+    "skirt_RL": "Optional skirt",
+    "skirt_RR": "Optional skirt",
+    "roof_well_seal": "Canvas flap outside the tack moulding, visible over the deck",
+    "skirt_moulding_RL": "Optional skirt",
+    "skirt_moulding_RR": "Optional skirt"
+  }
+}

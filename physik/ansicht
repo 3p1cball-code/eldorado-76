@@ -1,0 +1,16 @@
+#!/bin/bash
+# Render Workbench previews of the current test DAE on the workstation.
+#   bash ansicht views.json     writes vorschau/<name>.png
+# Blender runs as a flatpak on nobara and reads the DAE synchronised by run.
+set -eu
+cd "$(dirname "$0")"
+views=${1:-ansicht.json}
+remote=/home/alex/eld76_build_upBEuy/ansicht
+dae=/home/alex/eld76_build_upBEuy/physik/testprofile/current/vehicles/eld76_cadillac
+ssh nobara "mkdir -p $remote/out && rm -f $remote/out/*.png"
+rsync -a ansicht.py folding.py meshwork.py mapping.json "$views" testprofil/vehicles/eld76_cadillac/main.materials.json nobara:$remote/
+rsync -a testprofil/vehicles/eld76_cadillac/eld76_cadillac.dae testprofil/vehicles/eld76_cadillac/eld76_cadillac.jbeam testprofil/vehicles/eld76_cadillac/eld76_r13dial.color.png nobara:$dae/
+ssh nobara "cd $remote && nice -n 10 flatpak run org.blender.Blender -b -noaudio -P $remote/ansicht.py -- $dae/eld76_cadillac.dae $remote/main.materials.json $remote/mapping.json $remote/$(basename "$views") $remote/out" >ansicht.log 2>&1 || { tail -30 ansicht.log; exit 1; }
+grep -E 'RENDERED|Error' ansicht.log || true
+mkdir -p vorschau
+rsync -a nobara:$remote/out/ vorschau/
