@@ -1,10 +1,12 @@
 # 1976 Cadillac Fleetwood Eldorado
 
-A 3D model of the 1976 Eldorado Convertible, started in 3ds Max in 2008 and
-rebuilt in Blender in December 2026, and a drivable BeamNG.drive mod built from
-that model: a 991-node, 6,152-beam soft body with the 500 V8, the THM 425
+A 3D model of the 1976 Eldorado Convertible and a drivable BeamNG.drive mod
+built from it: a 991-node, 6,152-beam soft body with the 500 V8, the THM 425
 transaxle, torsion-bar front suspension, live rear axle, a folding convertible
-top and a tested damage model.
+top and a tested damage model. The car was modelled in 3ds Max from 2008 and
+appeared in the 2012 **King of the Hill** animation project; the final model is
+the author's own remodel in Blender 5.3 from December 2026, built with AI
+support (opencode). All renders and the mod are made from that remodel.
 
 ![1976 Cadillac Eldorado at golden hour](renders/01-golden-hour-front.png)
 
@@ -84,26 +86,20 @@ rigs and reference cars of the development suite are not part of it.
 
 ## Renders
 
-Six renders of the Blender master, 2560 x 1440, Cycles on the GPU. The scene is
+Four renders of the final model, 2560 x 1440, Cycles on the GPU. The scene is
 built by [`renders/cine.py`](renders/cine.py) on top of `eld76_cadillac.blend`:
 wet asphalt, physical sky, per-shot lamps and paint.
 
 ![Golden hour, front three-quarter](renders/01-golden-hour-front.png)
 *Golden hour, front three-quarter, top open.*
 
-![Twilight, rear three-quarter](renders/02-twilight-rear.png)
-*Twilight, rear three-quarter, top closed, fender skirts, tail lamps lit.*
-
-![Golden hour, side profile](renders/03-golden-hour-profile.png)
-*Side profile with the top closed and the fender skirts fitted.*
-
-![Grille and headlamp detail](renders/04-grille-detail.png)
+![Grille and headlamp detail](renders/02-grille-detail.png)
 *Grille, headlamp and hood ornament, shallow depth of field.*
 
-![Cockpit](renders/05-cockpit-sunset.png)
+![Cockpit](renders/03-cockpit-sunset.png)
 *Cabin from the driver's side: black dashboard and carpet, light beige leather, wood trim.*
 
-![Studio](renders/06-studio-dark.png)
+![Studio](renders/04-studio-dark.png)
 *Dark studio, front three-quarter, top closed.*
 
 ## In the game
@@ -138,6 +134,43 @@ that places the car, sets time of day and camera and saves the frames is in
 
 More: [italy-open-rear](beamng/beamng-italy-open-rear.jpg),
 [utah-closed-low](beamng/beamng-utah-closed-low.jpg).
+
+## History
+
+The 1976 Eldorado was modelled in 3ds Max between 2008 and 2012. The renders of
+that time tell the story of the red convertible arriving at the house on the
+hill; Alex called the project **King of the Hill** (xoio artists feature, 2012).
+The animation sequences rendered in 2012, three Premiere test cuts and the first
+animation tests from 2008 and 2010 are attached to the release. In 2015 and 2016
+the model was reworked for Corona Renderer. The final model is the author's own
+remodel in Blender 5.3 from December 2026, built with AI support (opencode); the
+renders above and the BeamNG mod are made from it.
+
+The complete timeline with all images is in [history/README.md](history/README.md).
+
+![Studio panorama, two side views, July 2012](history/images/2012-07-studio-panorama.jpg)
+*July 2012: studio panorama, 7680 x 1080, two side views of the finished 3ds Max model.*
+
+![First studio render, September 2008](history/images/2008-09-red-render.jpg)
+*September 2008: first studio render of the early model.*
+
+![Front render, May 2009](history/images/2009-05-front-render.jpg)
+*May 2009: front view of the model state `eldorado.max`.*
+
+![King of the Hill still, February 2012](history/images/2012-02-still-driveway.jpg)
+*February 2012: high-resolution still of the King of the Hill set.*
+
+![King of the Hill animation, February 2012](history/images/2012-02-animation-driveway.jpg)
+*February 2012: frame of the first animation sequence.*
+
+![King of the Hill animation, May 2012](history/images/2012-05-animation-interior.jpg)
+*May 2012: interior frame of the third animation sequence.*
+
+![King of the Hill animation, July 2012](history/images/2012-07-animation-rear.jpg)
+*July 2012: rear view with the top closed, fourth animation sequence.*
+
+![Corona renderer test, November 2015](history/images/2015-11-corona-test.jpg)
+*November 2015: test render of the front end during the Corona remodel.*
 
 ## Documentation
 
@@ -178,7 +211,11 @@ are in the translated documents.
 | `eld76_bewegung.blend` | Movement study: steering sweep, suspension and folding top geometry |
 | `eld76_wheel_15x6jk.blend`, `eld76_tire_lr78_15.blend` | Wheel and tyre parts |
 | `eld76_model_master_export.zip` | Exported master model (DAE, textures, materials) for rebuilding the mod |
-| `eldorado-max-milestones-2008-2011.zip`, `eldorado-max-milestones-2012-2016.zip` | Original 3ds Max milestones: `eldorado.max` 2009, `eldorado_01` 2010, `eldorado_10` 2010, `eldorado_20` 2010, `eldorado_30` 2010, `eldorado_40` 2011, `eldorado_44` 2011, `eldorado_47` 2012, `eldorado_47_rigged` 2012, `eldorado_4_roman` 2012, `eldorado_corona` 2016 |
+| `eldorado-max-milestones-2008-2011.zip` | 3ds Max milestones: `eldorado.max` 2009, `eldorado01_animation` 2009, `eldorado_01` 2010, `eldorado_10` 2010, `eldorado_20` 2010, `eldorado_30` 2010, `eldorado_40` 2011, `eldorado_44` 2011 |
+| `eldorado-max-milestones-2012-2016.zip` | 3ds Max milestones 2012: `eldorado_47`, `eldorado_47_rigged`, `eldorado_4_roman` |
+| `eldorado-corona-remodel-2015-2016.zip` | The Corona remodel: `eldorado_corona_70s.max` (2015, scene `corona70s`) and `eldorado_corona.max` (2016) |
+| `king-of-the-hill-cuttest-2012-02-14.mp4`, `king-of-the-hill-cuttest-2012-05-11.mp4`, `king-of-the-hill-cuttest-2012-07-28.mp4` | King of the Hill animation: three Premiere test cuts (1280 x 720, 9.5, 15 and 21 s) |
+| `animation-test-2008-11-04.avi`, `top-animation-test-2010-06-25.mp4` | First animation test (orbiting model, 2008) and folding-top animation test (2010) |
 
 ## Building from source
 

@@ -3,9 +3,12 @@
     flatpak run org.blender.Blender -b eld76_cadillac.blend -noaudio \
         -P cine.py -- <outdir> <shots,comma,separated|all> [preview]
 
-The scene replaces the studio set of the master with a procedural set: wet
-asphalt, a physical sky with a low sun, and per-shot lamps, paint and camera.
-Coordinates as in the master: -Y is the front, +X the driver's side, +Z up.
+Four shots of the current model: 01 golden hour front, 04 grille detail,
+05 cockpit, 06 dark studio. The scene replaces the studio set of the master
+with a procedural set: wet asphalt, a physical sky with a low sun, and per-shot
+lamps, paint and camera. The car is Dunbarton Green with a black dashboard,
+carpet and top and light beige leather. Coordinates as in the master: -Y is the
+front, +X the driver's side, +Z up.
 """
 import math
 import sys
@@ -326,29 +329,6 @@ def shot_01():
     scene.view_settings.exposure = -0.35
 
 
-def shot_02():
-    """Twilight, rear three-quarter, closed top with skirts, tail lamps on."""
-    configure('closed', True)
-    paint('green')
-    to_sun = sky(rot_deg=-23, elev_deg=1.3, strength=0.55, aerosol=4.4, sun=1.1)
-    sun_lamp(to_sun, 1.5, (1.0, 0.48, 0.24), 2.0)
-    lamps_on(rear=9.0, front=0.0)
-    area('Fill', (-5.0, 5.5, 4.5), (0.0, 0.5, 0.6), 8.0, 340, (0.70, 0.79, 1.0), 5.0)
-    camera((-4.35, 7.55, 0.92), (0.0, 0.38, 0.65), 46)
-    scene.view_settings.exposure = 0.32
-
-
-def shot_03():
-    """Warm low sun, side profile, closed top with skirts."""
-    configure('closed', True)
-    paint('green')
-    to_sun = sky(rot_deg=24, elev_deg=3.2, strength=0.42, aerosol=3.2, sun=1.2)
-    sun_lamp(to_sun, 2.5, (1.0, 0.60, 0.34), 2.2)
-    area('Fill', (7.0, -4.5, 4.2), (0.0, 0.0, 0.6), 9.0, 300, (0.86, 0.90, 1.0), 6.0)
-    camera((9.6, 0.05, 0.86), (0.0, 0.06, 0.65), 50)
-    scene.view_settings.exposure = -0.25
-
-
 def shot_04():
     """Detail: grille, driver-side headlamp and hood ornament, shallow focus."""
     configure('open', False)
@@ -390,11 +370,9 @@ def shot_06():
 
 SHOTS = {
     '01': ('01-golden-hour-front', shot_01),
-    '02': ('02-twilight-rear', shot_02),
-    '03': ('03-golden-hour-profile', shot_03),
-    '04': ('04-grille-detail', shot_04),
-    '05': ('05-cockpit-sunset', shot_05),
-    '06': ('06-studio-innsbruck-blue', shot_06),
+    '02': ('02-grille-detail', shot_04),
+    '03': ('03-cockpit-sunset', shot_05),
+    '04': ('04-studio-dark', shot_06),
 }
 wanted = list(SHOTS) if which == 'all' else [k.strip() for k in which.split(',')]
 
